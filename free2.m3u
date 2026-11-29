@@ -422,6 +422,9 @@ http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/11014/index.m3u8
 #EXTINF:0,Сваты 8
 #EXTGRP:Сваты
 http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/11047/index.m3u8
+#EXTINF:0,Сваты 9
+#EXTGRP:Сваты
+https://taptv.space/channel/3F26FC483AA52ED116/7585251794.m3u8
 
 # Новостные
 
@@ -7262,8 +7265,6 @@ http://hcpwa57m.lunexas.top/iptv/35FM8P753YUGHTYWHVBFNQHG/19411/index.m3u8
 #Кинозалы 2
 
 
-#EXTGRP:Кинозалы 2
-https://16.hls.gd/ch1000/mono.m3u8?token=skynex.v2_gUB6yepRRzv4kegoWebH6k82bP24T_x4Lplqoht40y1N2rATiEHhZ8h6AuF6I7Dpj4wDQQfN6g&nostub=1
 #EXTINF:0 tvg-id="ch773" tvg-name="BCU Fantastic HD" tvg-logo="https://rus.hls.gd/images/chIcons/773.png" tvg-rec="3", BCU Fantastic HD
 #EXTGRP:Кинозалы 2
 https://16.hls.gd/ch773/mono.m3u8?token=skynex.v2_XI1Y7hHEIupRkjlN2nASgw0w-rckx84KDG0jPLnKMya5VOMoGKvBsWZ_xzsAaf_cu4jIXLNC&nostub=1
@@ -8468,77 +8469,6 @@ http://cdntv.online/high/4862a9mx3f/1665.m3u8
 http://cdntv.online/high/4862a9mx3f/1670.m3u8
 
 
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/121?unique=2026-07-24+07%3A18%3A08.849860&access_token=1d582dcd-0d9f-4ce7-94b9-b85a9f3c6825",KinoMix Юрич
-http://kinowalk.hopto.org/yurich_kinomix_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/367?unique=2026-08-20+21%3A26%3A12.233828&access_token=5eb8ee8a-8a44-4763-9f55-bfe6cdb9dae0",KinoMix Юрич 2
-http://kinowalk.hopto.org/dak3767_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/131?unique=2026-04-18+14%3A59%3A01.656696&access_token=68e10dfb-bb95-4c50-ad98-3489a187164a",фильмы для вас
-http://kinowalk.hopto.org/maldrvsetv_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/138?unique=2026-02-20+01%3A57%3A49.533570&access_token=285f2593-438c-483d-9e44-56623b9aad6b",Фильмы сериалы 
-http://kinowalk.hopto.org/id582512126_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/143?unique=2026-02-20+01%3A57%3A49.533570&access_token=7f24d00a-1b96-4adf-83f3-ca15905f92ff",SerialTV
-http://kinowalk.hopto.org/serialtv_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/144?unique=2026-02-20+01%3A57%3A49.533570&access_token=727fd810-96be-4f07-97df-b005856b3d17",serial4u
-http://kinowalk.hopto.org/serial4u_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/154?unique=2026-02-20+01%3A57%3A49.533570&access_token=d9bdbd95-818b-47ce-afbb-f4b030cb55ed",Тоха Киноман
-http://kinowalk.hopto.org/kinomania_stream_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/156?unique=2026-02-20+01%3A57%3A49.533570&access_token=b6fa67dd-5172-4283-9628-d86364b1fdcd",Alex.Films
-http://kinowalk.hopto.org/alex.films_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/185?unique=2026-02-20+01%3A57%3A49.533570&access_token=4aba44f6-7587-4ca4-a6d6-363908f56698",swat2k
-http://kinowalk.hopto.org/swat2k_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/191?unique=2026-02-20+01%3A57%3A49.533570&access_token=02f463cf-9657-42e0-b756-f22e240371be",Осторожно Модерн 2
-http://kinowalk.hopto.org/ostorozhnomodern2_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/223?unique=2026-02-24+17%3A40%3A47.422997&access_token=aeac466b-009a-4300-8fa5-98d138320129",VHS кино
-http://kinowalk.hopto.org/and7610_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/276?unique=2026-04-19+06%3A56%3A07.841404&access_token=f18173b3-667d-4ffc-9ead-313f66f6d11b",MилаШ
-http://kinowalk.hopto.org/milah_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/308?unique=2026-06-15+09%3A48%3A56.207257&access_token=9be562f6-87ff-4ed6-accb-a66125d5d590",FRXNKL1N
-http://kinowalk.hopto.org/frxnkl1n_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/311?unique=2026-06-15+09%3A58%3A34.066788&access_token=86955f71-9d69-4085-80ab-d9f331afbaca",Кладовая Фильмов
-http://kinowalk.hopto.org/skladfilm_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/315?unique=2026-06-15+10%3A29%3A13.651493&access_token=840f7baa-6c2f-47db-9472-837aaec58b79",KinoPro
-http://kinowalk.hopto.org/kinopro_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/374?unique=2026-08-22+19%3A06%3A02.381591&access_token=fc4fd2e8-27db-4c33-9423-68ac534d0adc",KinoБайт-Лучшие фильмы
-http://kinowalk.hopto.org/moviebytes_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/184?unique=2026-02-20+01%3A57%3A49.533570&access_token=111465ff-a492-486d-908a-2a0a7ec61768",Video Channel
-http://kinowalk.hopto.org/video_channel_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/228?unique=2026-02-26+21%3A02%3A41.011694&access_token=aa5cad91-128d-4187-8055-0f170c7c99e0",АPRICUS live
-http://kinowalk.hopto.org/apricus_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/370?unique=2026-08-22+02%3A23%3A45.911848&access_token=d28a4b8e-a3c2-497b-8547-0754c45dadea",Kinowalk_tv
-http://kinowalk.hopto.org/kinowalk_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/134?unique=2026-07-25+13%3A55%3A22.216397&access_token=0a12131f-650c-4909-9a02-ba9a6b511825",ScripachTV
-http://kinowalk.hopto.org/scripachtv_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/132?unique=2026-02-20+01%3A57%3A49.533570&access_token=42dbd759-1434-4af9-96b3-e6d634113802",VideoArsenal
-http://kinowalk.hopto.org/videoarsenal_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/135?unique=2026-07-27+13%3A53%3A12.491531&access_token=313f9f43-066e-401a-9645-4dead7dddb50",SeleCaoTV
-http://kinowalk.hopto.org/selecaotv_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/136?unique=2026-07-27+13%3A53%3A27.708328&access_token=1d33d5f2-8488-4625-bdda-098f544bce49",SeleCaoTV1
-http://kinowalk.hopto.org/selecaotv1_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/122?unique=2026-02-20+01%3A57%3A49.533570&access_token=0951c630-f716-4483-8366-ffae49225224",Video_Prokat
-http://kinowalk.hopto.org/video_prokat_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/123?unique=2026-07-25+14%3A22%3A30.153830&access_token=4c53055d-6634-4781-a1e5-8be0b7bc16c6",MovieToper
-http://kinowalk.hopto.org/movietoper_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/124?unique=2026-07-25+13%3A44%3A26.077501&access_token=f037e8a6-3dab-48b7-916a-625f52c1c10e",TimeToHorror
-http://kinowalk.hopto.org/timetohorror_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/125?unique=2026-07-25+13%3A44%3A42.009275&access_token=34d5bab6-6672-4e67-8ba3-eac6b4a5b0b0",TimeToMovie
-http://kinowalk.hopto.org/timetomovie_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/126?unique=2026-02-20+01%3A57%3A49.533570&access_token=2a7cd4ef-01dc-448f-9d01-128118de1baa",Blockbusters Time
-http://kinowalk.hopto.org/blockbusterstime_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/226?unique=2026-07-27+13%3A37%3A32.858124&access_token=b2c8a399-c663-4a02-b7fc-f3c1f186c698",Cinema Time
-http://kinowalk.hopto.org/cinematime_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/129?unique=2026-07-27+13%3A36%3A24.469000&access_token=0064eb47-e70b-4d33-81b1-84bd304fb41b",kinolampa
-http://kinowalk.hopto.org/kinolampa_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/167?unique=2026-02-20+01%3A57%3A49.533570&access_token=77eb8084-5ba1-47ee-a11c-416e34cc979e",Пᛊየᛒьᵻӥ የጸሏ
-http://kinowalk.hopto.org/perviryad_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/181?unique=2026-02-20+01%3A57%3A49.533570&access_token=a81ca619-cbf8-4dd0-bcd4-f69512a038b7",VHS Forever
-http://kinowalk.hopto.org/vhs-forever_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/307?unique=2026-05-26+05%3A44%3A04.883875&access_token=dc8ba71e-5aa9-4382-a6ec-9834ea7ae601",ВИДЕОКАССЕТА
-http://kinowalk.hopto.org/vhs90e_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="http://kinowalk.hopto.org/static-content/logo/339?unique=2026-07-25+13%3A22%3A03.284209&access_token=4fce0ff3-0f3c-4456-86cd-bdafdff6f683",Фильмоскоп
-http://kinowalk.hopto.org/filmscope_live
-#EXTINF:-1 group-title="Кинозал 3" tvg-logo="https://goodgame.ru/files/avatars/av_1643154_P8Jo.jpg",Dimpon TV
-http://kinowalk.hopto.org/dimpon_live
-
 #EXTINF:0 group-title="Кинозал 3", ВсеТВ
 https://kinowalk.hopto.org/maldrvsetv_live
 #EXTINF:0 group-title="Кинозал 3", Kinowalk
@@ -9631,12 +9561,6 @@ http://176.118.197.101/CTC/index.m3u8
 http://176.118.197.101/Che/index.m3u8
 #EXTINF:-1 tvg-id="Че!" group-title="НТВ+" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Че!.png",Че!
 http://176.118.197.101/Che/mono.m3u8
-#EXTINF:-1 tvg-id="Кино ТВ HD" group-title="НТВ+" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Кино%20ТВ%20HD.png",Кино ТВ HD
-http://176.118.197.101:80/KinoTvHD/playlist.m3u8
-#EXTINF:-1 tvg-id="Кино ТВ HD" group-title="НТВ+" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Кино%20ТВ%20HD.png",Кино ТВ HD
-http://176.118.197.101/KinoTvHD/playlist.m3u8
-#EXTINF:-1 group-title="НТВ+",Кино ТВ HD
-http://176.118.197.101:80/KinoTvHD/playlist.m3u8
 #EXTINF:-1 group-title="НТВ+",Кино ТВ HD
 http://176.118.197.101/KinoTvHD/playlist.m3u8
 #EXTINF:-1 tvg-id="Cinema" group-title="НТВ+" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Cinema.png",Cinema
@@ -9683,8 +9607,6 @@ http://176.118.197.101/HCT/index.m3u8
 http://176.118.197.101/Komediya/index.m3u8
 #EXTINF:-1 tvg-id="Дом Кино" group-title="НТВ+" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Дом%20Кино.png",Дом Кино
 http://176.118.197.101/Dom_kino/index.m3u8
-#EXTINF:-1 tvg-id="Россия 24" group-title="НТВ+" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Россия%2024.png",Россия 24
-http://176.118.197.101/Rossiya24/mono.m3u8
 #EXTINF:-1 tvg-id="Еврокино" group-title="НТВ+" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Еврокино.png",Еврокино
 http://176.118.197.101/Evrokino/mono.m3u88
 #EXTINF:-1 tvg-id="Дом Кино" group-title="НТВ+" tvg-logo="https://raw.githubusercontent.com/25aibiz25-maker/edit/refs/heads/main/Дом%20Кино.png",Дом Кино
@@ -9810,440 +9732,6 @@ https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8
 https://stream.smotrim.ru/hls3/fasttv07/playlist_3.m3u8
 
 
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/2075/index.m3u8
-#EXTINF:0 tvg-rec="0",VF Disney Cartoon
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/15027/index.m3u8
-#EXTINF:0 tvg-rec="0",Карусель HD
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/20012/index.m3u8
-#EXTINF:0 tvg-rec="0",КиноМульт
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/20009/index.m3u8
-#EXTINF:0 tvg-rec="0",Kids TV HD
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/20008/index.m3u8
-#EXTINF:0 tvg-rec="0",В гостях у сказки HD
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/20005/index.m3u8
-#EXTINF:0 tvg-rec="0",СуперГерои HD
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/15099/index.m3u8
-#EXTINF:0 tvg-rec="0",Лёва HD
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/15098/index.m3u8
-#EXTINF:0 tvg-rec="0",Baby Time
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/20030/index.m3u8
-#EXTINF:0 tvg-rec="0",KinoKazka
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/15019/index.m3u8
-#EXTINF:0 tvg-rec="0",VF Союзмультфильм
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/14238/index.m3u8
-#EXTINF:0 tvg-rec="0",VF Ералаш
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/14163/index.m3u8
-#EXTINF:0 tvg-rec="0",ТипТоп HD
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/14007/index.m3u8
-#EXTINF:0 tvg-rec="7",Tiji TV
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/108/index.m3u8
-#EXTINF:0 tvg-rec="3",NickToons SE
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/6095/index.m3u8
-#EXTINF:0 tvg-rec="7",Gulli Girl
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/109/index.m3u8
-#EXTINF:0 tvg-rec="7",Nick Jr.
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/114/index.m3u8
-#EXTINF:0 tvg-rec="7",Nickelodeon
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/541/index.m3u8
-#EXTINF:0 tvg-rec="7",Детский мир
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/543/index.m3u8
-#EXTINF:0 tvg-rec="7",JimJam
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/138/index.m3u8
-#EXTINF:0 tvg-rec="7",Cartoon Network HD
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/143/index.m3u8
-#EXTINF:0 tvg-rec="7",Карусель
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/156/index.m3u8
-#EXTINF:0 tvg-rec="7",Мульт
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/909/index.m3u8
-#EXTINF:0 tvg-rec="7",Cartoonito
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/723/index.m3u8
-#EXTINF:0 tvg-rec="7",О!
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/727/index.m3u8
-#EXTINF:0 tvg-rec="7",Детский
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/730/index.m3u8
-#EXTINF:0 tvg-rec="7",В гостях у сказки
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/737/index.m3u8
-#EXTINF:0 tvg-rec="7",Мультимузыка
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/749/index.m3u8
-#EXTINF:0 tvg-rec="7",Мульт HD
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/921/index.m3u8
-#EXTINF:0 tvg-rec="3",Duck TV HD
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/1031/index.m3u8
-#EXTINF:0 tvg-rec="3",Baby TV
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/2084/index.m3u8
-#EXTINF:0 tvg-rec="3",СуперГерои
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/1041/index.m3u8
-#EXTINF:0 tvg-rec="7",NickToons HD
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/849/index.m3u8
-#EXTINF:0 tvg-rec="7",Радость моя
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/853/index.m3u8
-#EXTINF:0 tvg-rec="3",Рыжий
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/2052/index.m3u8
-#EXTINF:0 tvg-rec="3",Капитан Фантастика HD
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/2098/index.m3u8
-#EXTINF:0 tvg-rec="3",Смайл ТВ HD
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/2157/index.m3u8
-#EXTINF:0 tvg-rec="3",Мультиландия
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/5055/index.m3u8
-#EXTINF:0 tvg-rec="7",CineMan Cartoons 90
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/11001/index.m3u8
-#EXTINF:0 tvg-rec="7",CineMan Cartoons Short
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/11002/index.m3u8
-#EXTINF:0 tvg-rec="7",CineMan Cartoons Big
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/11003/index.m3u8
-#EXTINF:0 tvg-rec="7",StrahTV Кроха ТВ
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/11066/index.m3u8
-#EXTINF:0 tvg-rec="0",Сказки Зайки HD
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/14150/index.m3u8
-#EXTINF:0 tvg-rec="0",Yosso TV Kids
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/14173/index.m3u8
-#EXTINF:0 tvg-rec="0",Yosso TV Союзмульт
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/14178/index.m3u8
-#EXTINF:0 tvg-rec="0",Yosso TV Наше Детское
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/19433/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Пиксар FHD
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/15092/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Дисней FHD
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/15093/index.m3u8
-#EXTINF:0 tvg-rec="0",VF Мультуб
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/15520/index.m3u8
-#EXTINF:0 tvg-rec="0",VF Новогодние мультфильмы
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/15523/index.m3u8
-#EXTINF:0 tvg-rec="0",VF Скуби-Ду
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/17007/index.m3u8
-#EXTINF:0 tvg-rec="0",MYTV Kids
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/19409/index.m3u8
-#EXTINF:0 tvg-rec="0",BCU Little HD
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/19425/index.m3u8
-#EXTINF:0 tvg-rec="0",VeleS Kids
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/31646/index.m3u8
-#EXTINF:0 tvg-rec="0",StrahTV Том и Джерри
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/31721/index.m3u8
-#EXTINF:0 tvg-rec="0",Мультиландия HD
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/31910/index.m3u8
-#EXTINF:0 tvg-rec="0",Весёлые малыши HD
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/31918/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Фиксики
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30153/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Вуди Вудпекер
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30154/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Вспыш и чудо-машинки
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30155/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Утиные истории
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30156/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Три кота
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30157/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Свинка Пеппа
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30158/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Peppa Pig
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30159/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Простоквашино
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30160/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Ну, погоди!
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30161/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Тимон и Пумба
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30164/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Суперкрошки
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30165/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Смурфики
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30166/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Щенячий патруль
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30167/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Смешарики
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30168/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Симпсоны
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30169/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Розовая пантера
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30170/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Рик и Морти
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30171/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Рапунцель
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30172/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Пчёлка Майя
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30173/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Панда и Антилопа
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30174/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Охотники за привидениями
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30175/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Очень странные делишки
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30176/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Мишки Гамми
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30177/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Мини-мишки
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30178/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Микки Маус
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30179/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Маша и Медведь
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30180/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Даша-путешественница
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30181/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Леди Баг и Супер-Кот
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30182/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Крепыш и команда
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30183/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Корги по имени Моко
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30184/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Губка Боб
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30186/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Гриффины
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30187/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Еноты
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30188/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Енотки. Первые слова
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30189/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Экстрасенсы
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30190/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Чип и Дейл
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30191/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Чудеса на виражах
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30192/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Бивис и Батт-Хед
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30193/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Аладдин
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30194/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Барбоскины
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30195/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Подводная одиссея
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30196/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV 101 далматинец
-#EXTGRP:Детские
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/30198/index.m3u8
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/31930/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Детский мир 4K
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30150/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Воскресное утро 90х
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30152/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Фиксики
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30153/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Вуди Вудпекер
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30154/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Вспыш и чудо-машинки
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30155/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Утиные истории
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30156/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Три кота
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30157/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Свинка Пеппа
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30158/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Peppa Pig
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30159/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Простоквашино
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30160/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Ну, погоди!
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30161/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Том и Джерри 4K
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30162/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Тимон и Пумба
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30164/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Суперкрошки
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30165/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Смурфики
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30166/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Щенячий патруль
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30167/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Смешарики
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30168/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Симпсоны
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30169/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Розовая пантера
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30170/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Рик и Морти
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30171/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Рапунцель
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30172/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Пчёлка Майя
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30173/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Панда и Антилопа
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30174/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Охотники за привидениями
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30175/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Очень странные делишки
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30176/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Мишки Гамми
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30177/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Мини-мишки
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30178/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Микки Маус
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30179/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Маша и Медведь
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30180/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Даша-путешественница
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30181/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Леди Баг и Супер-Кот
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30182/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Крепыш и команда
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30183/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Корги по имени Моко
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30184/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Губка Боб
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30186/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Гриффины
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30187/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Еноты
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30188/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Енотки. Первые слова
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30189/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Экстрасенсы
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30190/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Чип и Дейл
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30191/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Чудеса на виражах
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30192/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Бивис и Батт-Хед
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30193/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Аладдин
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30194/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Барбоскины
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30195/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV Подводная одиссея
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30196/index.m3u8
-#EXTINF:0 tvg-rec="0",Venera.TV 101 далматинец
-#EXTGRP:Детские
-http://66a7f85a.amazzin.pw/iptv/RSZ4CMSH483GSAY2FW9QY54E/30198/index.m3u8
-
 
 
 
@@ -10273,72 +9761,26 @@ https://taptv.space/channel/3F26FC483AA52ED116/4139034795.m3u8
 https://taptv.space/channel/3F26FC483AA52ED116/9960899037.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF Карточный домик
 https://taptv.space/channel/3F26FC483AA52ED116/1560102214.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Disney Movie
-https://taptv.space/channel/3F26FC483AA52ED116/7267123516.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF Теория большого взрыва
 https://taptv.space/channel/3F26FC483AA52ED116/1664292917.m3u8
-#EXTINF:-1 group-title="🍭 VF" catchup="shift" catchup-days="3",VF Сериалы Турции
-https://taptv.space/channel/3F26FC483AA52ED116/5851989195.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF Вестерн
 https://taptv.space/channel/3F26FC483AA52ED116/6186167415.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF Маски Шоу
 https://taptv.space/channel/3F26FC483AA52ED116/5353951822.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF Каламбур
 https://taptv.space/channel/3F26FC483AA52ED116/4986324045.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Авто
-https://taptv.space/channel/3F26FC483AA52ED116/1667568852.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Охота
-https://taptv.space/channel/3F26FC483AA52ED116/4807827514.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Домашний повар
-https://taptv.space/channel/3F26FC483AA52ED116/5517174502.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Путешествия
-https://taptv.space/channel/3F26FC483AA52ED116/2852137964.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Рыбалка
-https://taptv.space/channel/3F26FC483AA52ED116/2867456039.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Стройка
-https://taptv.space/channel/3F26FC483AA52ED116/4563440755.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Мультуб
-https://taptv.space/channel/3F26FC483AA52ED116/2174725005.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Новогодние мультфильмы
-https://taptv.space/channel/3F26FC483AA52ED116/9711919205.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Скуби-Ду
-https://taptv.space/channel/3F26FC483AA52ED116/4867389984.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF VHS Cartoon
-https://taptv.space/channel/3F26FC483AA52ED116/6129278413.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Малыш
-https://taptv.space/channel/3F26FC483AA52ED116/7408679243.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Disney Cartoon
-https://taptv.space/channel/3F26FC483AA52ED116/8675141376.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Союзмультфильм
-https://taptv.space/channel/3F26FC483AA52ED116/1614647088.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Ералаш
-https://taptv.space/channel/3F26FC483AA52ED116/6735827659.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Cartoon 18+
-https://taptv.space/channel/3F26FC483AA52ED116/1420946572.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Граиндхаус
-https://taptv.space/channel/3F26FC483AA52ED116/8969401215.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Юмор 18+
-https://taptv.space/channel/3F26FC483AA52ED116/4277103828.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF Уральские пельмени
 https://taptv.space/channel/3F26FC483AA52ED116/4863629317.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Кухня
-https://taptv.space/channel/3F26FC483AA52ED116/6010499653.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF Баня
 https://taptv.space/channel/3F26FC483AA52ED116/7562335084.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF Однажды в России
 https://taptv.space/channel/3F26FC483AA52ED116/4409248465.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Концерты
-https://taptv.space/channel/3F26FC483AA52ED116/4523094505.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF Орел и решка
 https://taptv.space/channel/3F26FC483AA52ED116/6894111755.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF КВН
 https://taptv.space/channel/3F26FC483AA52ED116/3194483275.m3u8
 #EXTINF:-1 group-title="🍭 VF" catchup="shift" catchup-days="7",VF Adventure
 https://taptv.space/channel/3F26FC483AA52ED116/5117924318.m3u8
-#EXTINF:-1 group-title="🍭 VF" catchup="shift" catchup-days="7",VF Anime
-https://taptv.space/channel/3F26FC483AA52ED116/3596696149.m3u8
-#EXTINF:-1 group-title="🍭 VF" catchup="shift" catchup-days="7",VF Cartoon
-https://taptv.space/channel/3F26FC483AA52ED116/8734010641.m3u8
 #EXTINF:-1 group-title="🍭 VF" catchup="shift" catchup-days="7",VF Comedy
 https://taptv.space/channel/3F26FC483AA52ED116/3830985278.m3u8
 #EXTINF:-1 group-title="🍭 VF" catchup="shift" catchup-days="7",VF Family
@@ -10377,8 +9819,6 @@ https://taptv.space/channel/3F26FC483AA52ED116/5909034353.m3u8
 https://taptv.space/channel/3F26FC483AA52ED116/6478117544.m3u8
 #EXTINF:-1 group-title="🍭 VF" catchup="shift" catchup-days="7",VF Фильмы СССР
 https://taptv.space/channel/3F26FC483AA52ED116/3774784927.m3u8
-#EXTINF:-1 group-title="🍭 VF" catchup="shift" catchup-days="7",VF Мультфильмы СССР
-https://taptv.space/channel/3F26FC483AA52ED116/1544285533.m3u8
 #EXTINF:-1 group-title="🍭 VF" catchup="shift" catchup-days="7",VF Боевик
 https://taptv.space/channel/3F26FC483AA52ED116/9693423043.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF Сваты
@@ -10401,10 +9841,6 @@ https://taptv.space/channel/3F26FC483AA52ED116/8452161081.m3u8
 https://taptv.space/channel/3F26FC483AA52ED116/6493592213.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF Thriller
 https://taptv.space/channel/3F26FC483AA52ED116/3471796161.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Индия
-https://taptv.space/channel/3F26FC483AA52ED116/8501452915.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF История
-https://taptv.space/channel/3F26FC483AA52ED116/8155128823.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF Comics
 https://taptv.space/channel/3F26FC483AA52ED116/6395307698.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF Криминал
@@ -10471,42 +9907,18 @@ https://taptv.space/channel/3F26FC483AA52ED116/9405465367.m3u8
 https://taptv.space/channel/3F26FC483AA52ED116/4769742562.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF Сериал 4K
 https://taptv.space/channel/3F26FC483AA52ED116/8184608991.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Top Series
-https://taptv.space/channel/3F26FC483AA52ED116/7406605385.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Art house
-https://taptv.space/channel/3F26FC483AA52ED116/2705318614.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF Detective
 https://taptv.space/channel/3F26FC483AA52ED116/4528091430.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF Fantastic
 https://taptv.space/channel/3F26FC483AA52ED116/5185931189.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF Оскар
 https://taptv.space/channel/3F26FC483AA52ED116/1925446249.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Король и Шут
-https://taptv.space/channel/3F26FC483AA52ED116/1126477572.m3u8
 #EXTINF:-1 group-title="🍭 VF" catchup="shift" catchup-days="7",VF Легенды Ретро ФМ
 https://taptv.space/channel/3F26FC483AA52ED116/9675204550.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Музыкальный Новый год!
-https://taptv.space/channel/3F26FC483AA52ED116/2818774421.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Modern Talking
-https://taptv.space/channel/3F26FC483AA52ED116/9266859526.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Britney Spears
-https://taptv.space/channel/3F26FC483AA52ED116/2252485224.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Музыка
-https://taptv.space/channel/3F26FC483AA52ED116/1444697561.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Music
-https://taptv.space/channel/3F26FC483AA52ED116/4042909949.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF Rock
 https://taptv.space/channel/3F26FC483AA52ED116/6387485467.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Караоке
-https://taptv.space/channel/3F26FC483AA52ED116/2507484365.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Шансон
-https://taptv.space/channel/3F26FC483AA52ED116/1320047668.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Музсоюз
-https://taptv.space/channel/3F26FC483AA52ED116/1654045530.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF Metal
 https://taptv.space/channel/3F26FC483AA52ED116/8357999941.m3u8
-#EXTINF:-1 group-title="🍭 VF",VF Rap
-https://taptv.space/channel/3F26FC483AA52ED116/9187865866.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF Хит-парад
 https://taptv.space/channel/3F26FC483AA52ED116/9225068857.m3u8
 #EXTINF:-1 group-title="🍭 VF",VF Русский рок
@@ -10641,14 +10053,10 @@ https://taptv.space/channel/3F26FC483AA52ED116/8123336554.m3u8
 https://taptv.space/channel/3F26FC483AA52ED116/8771280591.m3u8
 #EXTINF:-1 group-title="🍧 BCU",BCU Little HD
 https://taptv.space/channel/3F26FC483AA52ED116/8685542561.m3u8
-#EXTINF:-1 group-title="🍧 BCU" catchup="shift" catchup-days="7",BCU Multserial HD
-https://taptv.space/channel/3F26FC483AA52ED116/8754743017.m3u8
 #EXTINF:-1 group-title="🍧 BCU" catchup="shift" catchup-days="7",BCU Kids HD
 https://taptv.space/channel/3F26FC483AA52ED116/9919290011.m3u8
 #EXTINF:-1 group-title="🍧 BCU" catchup="shift" catchup-days="7",BCU Kids+ HD
 https://taptv.space/channel/3F26FC483AA52ED116/4039761056.m3u8
-#EXTINF:-1 group-title="🍧 BCU",BCU Kids 4K
-https://taptv.space/channel/3F26FC483AA52ED116/6757747931.m3u8
 #EXTINF:-1 group-title="🍧 BCU",BCU Russia 90s HD
 https://taptv.space/channel/3F26FC483AA52ED116/3018342374.m3u8
 #EXTINF:-1 group-title="📦 BOX",BOX Franchise HD
@@ -10699,12 +10107,6 @@ https://taptv.space/channel/3F26FC483AA52ED116/6068680673.m3u8
 https://taptv.space/channel/3F26FC483AA52ED116/7100351809.m3u8
 #EXTINF:-1 group-title="📦 BOX",BOX Kosmo 4K
 https://taptv.space/channel/3F26FC483AA52ED116/5788589856.m3u8
-#EXTINF:-1 group-title="📦 BOX",BOX Metall HD
-https://taptv.space/channel/3F26FC483AA52ED116/5665796002.m3u8
-#EXTINF:-1 group-title="📦 BOX",BOX RU.RAP HD
-https://taptv.space/channel/3F26FC483AA52ED116/9922585715.m3u8
-#EXTINF:-1 group-title="📦 BOX",BOX Relax 4K
-https://taptv.space/channel/3F26FC483AA52ED116/1686372390.m3u8
 #EXTINF:-1 group-title="📦 BOX",BOX Docu HD
 https://taptv.space/channel/3F26FC483AA52ED116/4287119612.m3u8
 #EXTINF:-1 group-title="📦 BOX",BOX Travel Premiere HD
@@ -10937,26 +10339,6 @@ https://taptv.space/channel/3F26FC483AA52ED116/3899233151.m3u8
 https://taptv.space/channel/3F26FC483AA52ED116/3676835237.m3u8
 #EXTINF:-1 group-title="🟣 Yosso",Yosso TV Netflix
 https://taptv.space/channel/3F26FC483AA52ED116/5704215170.m3u8
-#EXTINF:-1 group-title="🟣 Yosso",Yosso TV Disney
-https://taptv.space/channel/3F26FC483AA52ED116/9888139914.m3u8
-#EXTINF:-1 group-title="🟣 Yosso",Yosso TV Best
-https://taptv.space/channel/3F26FC483AA52ED116/7991260036.m3u8
-#EXTINF:-1 group-title="🟣 Yosso",Yosso TV Kids
-https://taptv.space/channel/3F26FC483AA52ED116/2683541974.m3u8
-#EXTINF:-1 group-title="🟣 Yosso",Yosso TV Союзмульт
-https://taptv.space/channel/3F26FC483AA52ED116/6477584323.m3u8
-#EXTINF:-1 group-title="🟣 Yosso",Yosso TV Наше Детское
-https://taptv.space/channel/3F26FC483AA52ED116/3014294954.m3u8
-#EXTINF:-1 group-title="🟣 Yosso",Yosso TV Music Hits
-https://taptv.space/channel/3F26FC483AA52ED116/5544238058.m3u8
-#EXTINF:-1 group-title="🟣 Yosso",Yosso TV Food
-https://taptv.space/channel/3F26FC483AA52ED116/8520165439.m3u8
-#EXTINF:-1 group-title="🟣 Yosso",Yosso TV Science
-https://taptv.space/channel/3F26FC483AA52ED116/3757182246.m3u8
-#EXTINF:-1 group-title="🟣 Yosso",Yosso TV Nature
-https://taptv.space/channel/3F26FC483AA52ED116/7636985167.m3u8
-#EXTINF:-1 group-title="🟣 Yosso",Yosso TV Travel
-https://taptv.space/channel/3F26FC483AA52ED116/6415235207.m3u8
 #EXTINF:-1 group-title="🟣 Yosso",Yosso TV 4K HDR
 https://taptv.space/channel/3F26FC483AA52ED116/5346196459.m3u8
 #EXTINF:-1 group-title="🗽 Liberty",Liberty DC HD
@@ -10975,12 +10357,8 @@ https://taptv.space/channel/3F26FC483AA52ED116/9043971131.m3u8
 https://taptv.space/channel/3F26FC483AA52ED116/4233070095.m3u8
 #EXTINF:-1 group-title="🗽 Liberty",Liberty Кино Микс 4K
 https://taptv.space/channel/3F26FC483AA52ED116/1561546288.m3u8
-#EXTINF:-1 group-title="🗽 Liberty",Liberty Симпсоны HD
-https://taptv.space/channel/3F26FC483AA52ED116/8993125485.m3u8
 #EXTINF:-1 group-title="🗽 Liberty",Liberty Сваты HD
 https://taptv.space/channel/3F26FC483AA52ED116/7585251794.m3u8
-#EXTINF:-1 group-title="🗽 Liberty",Liberty South Park HD
-https://taptv.space/channel/3F26FC483AA52ED116/8028854145.m3u8
 #EXTINF:-1 group-title="🗽 Liberty",Liberty Комедии HD
 https://taptv.space/channel/3F26FC483AA52ED116/1413815694.m3u8
 #EXTINF:-1 group-title="🗽 Liberty",Liberty Сериалы HD
@@ -10989,14 +10367,8 @@ https://taptv.space/channel/3F26FC483AA52ED116/4256272385.m3u8
 https://taptv.space/channel/3F26FC483AA52ED116/7827756156.m3u8
 #EXTINF:-1 group-title="🗽 Liberty",Liberty Кино ENG 4K
 https://taptv.space/channel/3F26FC483AA52ED116/1678279426.m3u8
-#EXTINF:-1 group-title="🗽 Liberty",Liberty Мульт ENG 4K
-https://taptv.space/channel/3F26FC483AA52ED116/1477421275.m3u8
-#EXTINF:-1 group-title="🗽 Liberty",Liberty Кино UKR 4K
-https://taptv.space/channel/3F26FC483AA52ED116/2092736007.m3u8
 #EXTINF:-1 group-title="🗽 Liberty",Liberty РусФильм 4K
 https://taptv.space/channel/3F26FC483AA52ED116/7314675188.m3u8
-#EXTINF:-1 group-title="🗽 Liberty",Liberty Индия 4K
-https://taptv.space/channel/3F26FC483AA52ED116/8141959662.m3u8
 #EXTINF:-1 group-title="🗽 Liberty",Liberty Куб 4K
 https://taptv.space/channel/3F26FC483AA52ED116/8562958758.m3u8
 #EXTINF:-1 group-title="🗽 Liberty",Liberty Семейный 4K
@@ -11015,14 +10387,6 @@ https://taptv.space/channel/3F26FC483AA52ED116/8040669378.m3u8
 https://taptv.space/channel/3F26FC483AA52ED116/3131886555.m3u8
 #EXTINF:-1 group-title="🗽 Liberty",Liberty Fan HD
 https://taptv.space/channel/3F26FC483AA52ED116/6801689092.m3u8
-#EXTINF:-1 group-title="🗽 Liberty",Liberty XX Век 4K
-https://taptv.space/channel/3F26FC483AA52ED116/5463369525.m3u8
-#EXTINF:-1 group-title="🗽 Liberty",Liberty Планктон HD
-https://taptv.space/channel/3F26FC483AA52ED116/1217571397.m3u8
-#EXTINF:-1 group-title="🗽 Liberty",Liberty Мульт UKR HD
-https://taptv.space/channel/3F26FC483AA52ED116/8112593827.m3u8
-#EXTINF:-1 group-title="🗽 Liberty",Liberty Кино UKR HD
-https://taptv.space/channel/3F26FC483AA52ED116/5125637721.m3u8
 #EXTINF:-1 group-title="🗽 Liberty",Liberty Dreamworks 4K
 https://taptv.space/channel/3F26FC483AA52ED116/9521477540.m3u8
 #EXTINF:-1 group-title="🗽 Liberty",Liberty Криминал 4K
@@ -11035,28 +10399,10 @@ https://taptv.space/channel/3F26FC483AA52ED116/7701261132.m3u8
 https://taptv.space/channel/3F26FC483AA52ED116/1472033019.m3u8
 #EXTINF:-1 group-title="🗽 Liberty",Liberty Pixar HD
 https://taptv.space/channel/3F26FC483AA52ED116/2203510866.m3u8
-#EXTINF:-1 group-title="🗽 Liberty",Liberty Disney HD
-https://taptv.space/channel/3F26FC483AA52ED116/3875384161.m3u8
-#EXTINF:-1 group-title="🗽 Liberty",Liberty Бебимульт HD
-https://taptv.space/channel/3F26FC483AA52ED116/4744996530.m3u8
-#EXTINF:-1 group-title="🗽 Liberty",Liberty Мульт UKR 4K
-https://taptv.space/channel/3F26FC483AA52ED116/1918575225.m3u8
-#EXTINF:-1 group-title="🗽 Liberty",Liberty Мульт 4K
-https://taptv.space/channel/3F26FC483AA52ED116/1004589955.m3u8
-#EXTINF:-1 group-title="🗽 Liberty",Liberty BBC HD
-https://taptv.space/channel/3F26FC483AA52ED116/6469498211.m3u8
-#EXTINF:-1 group-title="🗽 Liberty",Liberty Планета360 HD
-https://taptv.space/channel/3F26FC483AA52ED116/5727526916.m3u8
-#EXTINF:-1 group-title="🗽 Liberty",Liberty Наука HD
-https://taptv.space/channel/3F26FC483AA52ED116/4456308003.m3u8
-#EXTINF:-1 group-title="🗽 Liberty",Liberty Автогир HD
-https://taptv.space/channel/3F26FC483AA52ED116/8501966416.m3u8
 #EXTINF:-1 group-title="🗽 Liberty",Liberty Занавес HD
 https://taptv.space/channel/3F26FC483AA52ED116/1102725502.m3u8
 #EXTINF:-1 group-title="🗽 Liberty",Liberty Шоу HD
 https://taptv.space/channel/3F26FC483AA52ED116/7320171137.m3u8
-#EXTINF:-1 group-title="🗽 Liberty",Liberty Эротика HD
-https://taptv.space/channel/3F26FC483AA52ED116/6112400093.m3u8
 #EXTINF:-1 group-title="🎃 Magic",Magic Karate HD
 https://taptv.space/channel/3F26FC483AA52ED116/2225955543.m3u8
 #EXTINF:-1 group-title="🎃 Magic",Magic VHS HD
@@ -11109,136 +10455,6 @@ https://taptv.space/channel/3F26FC483AA52ED116/3180683930.m3u8
 
 
 
-#EXTINF:0 group-title="BCU" tvg-logo="https://iptvx.one/picons/bcu-action.png" tvg-id="bcu-action",BCU Action
-http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/11027/index.m3u8
-#http://85bf102f.kazaktelekom.com/iptv/PV75VQNMKV69RQ/11027/index.m3u8
-
-#EXTINF:0 group-title="BCU" tvg-logo="https://iptvx.one/picons/bcu-catastrophe.png" tvg-id="bcu-catastrophe",BCU Catastrophe
-http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/11028/index.m3u8
-#http://91ea1cae.edemist.com/iptv/YPYAYTZV9TYE5V/11028/index.m3u8
-
-
-#EXTINF:0 group-title="BCU",BCU Cinema+
-http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/11030/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/11030/index.m3u8
-#http://91ea1cae.edemist.com/iptv/YPYAYTZV9TYE5V/11030/index.m3u8
-
-#EXTINF:0 group-title="BCU" tvg-logo="https://iptvx.one/picons/bcu-comedy.png" tvg-id="bcu-comedy",BCU Comedy
-http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/15026/index.m3u8
-
-#EXTINF:0 group-title="BCU" tvg-logo="https://iptvx.one/picons/bcu-fantastic.png" tvg-id="bcu-fantastic",BCU Fantastic
-http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/11032/index.m3u8
-
-
-#EXTINF:0 group-title="BCU" tvg-logo="https://iptvx.one/picons/bcu-kinozal-prem-2.png" tvg-id="bcu-kinozal-prem-2",BCU Premiere 2
-http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/11016/index.m3u8
-#http://85bf102f.kazaktelekom.com/iptv/PV75VQNMKV69RQ/11016/index.m3u8
-
-
-#EXTINF:0 group-title="BCU" tvg-logo="https://iptvx.one/picons/bcu-russian.png" tvg-id="bcu-russian",BCU Russian
-http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/11041/index.m3u8
-
-#EXTINF:0 group-title="BCU" tvg-logo="https://iptvx.one/picons/bcu-stars.png" tvg-id="bcu-stars",BCU Stars
-http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/11044/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/11044/index.m3u8
-#http://91ea1cae.edemist.com/iptv/YPYAYTZV9TYE5V/11044/index.m3u8
-
-#EXTINF:0 group-title="BCU" tvg-logo="https://iptvx.one/picons/bcu-sssr-hd.png" tvg-id="bcu-sssr",BCU СССР
-http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/11026/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/11026/index.m3u8
-#http://91ea1cae.edemist.com/iptv/YPYAYTZV9TYE5V/11026/index.m3u8
-
-
-# BOX
-
-
-#EXTINF:0 group-title="BOX" tvg-logo="https://iptvx.one/picons/box-cyber.png" tvg-id="box-cyber",BOX Cyber
-http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/19421/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/19421/index.m3u8
-#http://91ea1cae.edemist.com/iptv/YPYAYTZV9TYE5V/19421/index.m3u8
-
-#EXTINF:0 group-title="BOX" tvg-logo="https://iptvx.one/picons/box-fantasy.png" tvg-id="box-fantasy",BOX Fantasy
-http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/20156/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/20156/index.m3u8
-#http://91ea1cae.edemist.com/iptv/YPYAYTZV9TYE5V/20156/index.m3u8
-
-#EXTINF:0 group-title="BOX" tvg-logo="https://iptvx.one/picons/box-franchise.png" tvg-id="box-franchise",BOX Franchise
-http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/19274/index.m3u8
-#http://91ea1cae.edemist.com/iptv/YPYAYTZV9TYE5V/19274/index.m3u8
-
-#EXTINF:0 group-title="BOX" tvg-logo="https://iptvx.one/picons/box-gangster.png" tvg-id="box-gangster",BOX Gangster
-http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/19277/index.m3u8
-
-#EXTINF:0 group-title="BOX" tvg-logo="https://iptvx.one/picons/box-hybrid.png" tvg-id="box-hybrid",BOX Hybrid
-http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/19275/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/19275/index.m3u8
-#http://91ea1cae.edemist.com/iptv/YPYAYTZV9TYE5V/19275/index.m3u8
-
-#EXTINF:0 group-title="BOX" tvg-logo="https://iptvx.one/picons/box-oscar.png" tvg-id="box-oscar",BOX Oscar
-http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/19278/index.m3u8
-
-#EXTINF:0 group-title="BOX" tvg-logo="https://iptvx.one/picons/box-relax.png" tvg-id="box-relax",BOX Relax 4K
-http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/19283/index.m3u8
-
-#EXTINF:0 group-title="BOX" tvg-logo="https://iptvx.one/picons/box-remast-4k.png" tvg-id="box-remast-4k",BOX Remast 4K
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/20158/index.m3u8
-#http://91ea1cae.edemist.com/iptv/YPYAYTZV9TYE5V/20158/index.m3u8
-
-#EXTINF:0 group-title="BOX" tvg-logo="https://iptvx.one/picons/box-spy.png" tvg-id="box-spy",BOX Spy
-http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/19285/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/19285/index.m3u8
-#http://91ea1cae.edemist.com/iptv/YPYAYTZV9TYE5V/19285/index.m3u8
-
-#EXTINF:0 group-title="BOX" tvg-logo="https://iptvx.one/picons/box-western.png" tvg-id="box-western",BOX Western
-http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/19419/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/19419/index.m3u8
-#http://91ea1cae.edemist.com/iptv/YPYAYTZV9TYE5V/19419/index.m3u8
-
-#EXTINF:0 group-title="BOX" tvg-logo="https://iptvx.one/picons/box-zombie.png" tvg-id="box-zombie",BOX Zombie
-http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/19420/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/19420/index.m3u8
-#http://91ea1cae.edemist.com/iptv/YPYAYTZV9TYE5V/19420/index.m3u8
-
-
-#EXTINF:0 group-title="BOX" tvg-id="6696" tvg-logo="http://epg.one/img2/6696.png" tvg-rec="0",BOX Franchise HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/19274/index.m3u8
-#EXTINF:0 group-title="BOX" tvg-id="6697" tvg-logo="http://epg.one/img2/6697.png" tvg-rec="0",BOX Hybrid HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/19275/index.m3u8
-#EXTINF:0 group-title="BOX" tvg-id="6834" tvg-logo="http://epg.one/img2/6834.png" tvg-rec="0",BOX Cyber HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/19421/index.m3u8
-#EXTINF:0 group-title="BOX" tvg-id="6699" tvg-logo="http://epg.one/img2/6699.png" tvg-rec="0",BOX Gangster HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/19277/index.m3u8
-#EXTINF:0 group-title="BOX" tvg-id="6700" tvg-logo="http://epg.one/img2/6700.png" tvg-rec="0",BOX Oscar HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/19278/index.m3u8
-#EXTINF:0 group-title="BOX" tvg-id="6701" tvg-logo="http://epg.one/img2/6701.png" tvg-rec="0",BOX Memory HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/19279/index.m3u8
-#EXTINF:0 group-title="BOX" tvg-id="6708" tvg-logo="http://epg.one/img2/6708.png" tvg-rec="0",BOX Relax 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/19283/index.m3u8
-#EXTINF:0 group-title="BOX" tvg-id="6705" tvg-logo="http://epg.one/img2/6705.png" tvg-rec="0",BOX Spy HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/19285/index.m3u8
-#EXTINF:0 group-title="BOX" tvg-id="6832" tvg-logo="http://epg.one/img2/6832.png" tvg-rec="0",BOX Western HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/19419/index.m3u8
-#EXTINF:0 group-title="BOX" tvg-id="6833" tvg-logo="http://epg.one/img2/6833.png" tvg-rec="0",BOX Zombie HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/19420/index.m3u8
-#EXTINF:0 group-title="BOX" tvg-id="6704" tvg-logo="http://epg.one/img2/6704.png" tvg-rec="0",BOX Game HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/19284/index.m3u8
-#EXTINF:0 group-title="BOX" tvg-id="7488" tvg-logo="http://epg.one/img2/7488.png" tvg-rec="0",BOX Ghost HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/20154/index.m3u8
-#EXTINF:0 group-title="BOX" tvg-id="7490" tvg-logo="http://epg.one/img2/7490.png" tvg-rec="0",BOX Fantasy HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/20156/index.m3u8
-#EXTINF:0 group-title="BOX" tvg-id="7491" tvg-logo="http://epg.one/img2/7491.png" tvg-rec="0",BOX Premiere 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/20157/index.m3u8
-#EXTINF:0 group-title="BOX" tvg-id="7492" tvg-logo="http://epg.one/img2/7492.png" tvg-rec="0",BOX Remast 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/20158/index.m3u8
-#EXTINF:0 group-title="BOX" tvg-id="7493" tvg-logo="http://epg.one/img2/7493.png" tvg-rec="0",BOX Mayday HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/20159/index.m3u8
-#EXTINF:0 group-title="BOX" tvg-id="6698" tvg-logo="http://epg.one/img2/6698.png" tvg-rec="0",BOX Anime HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/19276/index.m3u8
-#EXTINF:0 group-title="BOX" tvg-id="6702" tvg-logo="http://epg.one/img2/6702.png" tvg-rec="0",BOX M.Serial HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/19280/index.m3u8
-#EXTINF:0 group-title="BOX" tvg-id="6703" tvg-logo="http://epg.one/img2/6703.png" tvg-rec="0",BOX Serial HD
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9MSM7C9DAAU53WUVEM8CLGCG/19281/index.m3u8
-
 
 
 
@@ -11290,419 +10506,7 @@ http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/16064/index.m3u8
 #EXTGRP:Cineman
 http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/16065/index.m3u8
 
-# Eye
 
-#EXTINF:0 group-title="Eye" tvg-logo="https://iptvx.one/picons/eye-criminal.png" tvg-id="eye-criminal",Eye Criminal
-#http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/17067/index.m3u8
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/17067/index.m3u8
-
-#EXTINF:0 group-title="Eye" tvg-logo="https://iptvx.one/picons/eye-frozen.png" tvg-id="eye-frozen",Eye Frozen
-http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/17066/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/17066/index.m3u8
-
-#EXTINF:0 group-title="Eye" tvg-logo="https://iptvx.one/picons/eye-media.png" tvg-id="eye-media",Eye Media
-http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/17064/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/17064/index.m3u8
-
-#EXTINF:0 group-title="Eye" tvg-logo="https://iptvx.one/picons/eye-modern.png" tvg-id="eye-modern",Eye Modern
-#http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/17068/index.m3u8
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/17068/index.m3u8
-
-#EXTINF:0 group-title="Eye" tvg-logo="https://iptvx.one/picons/eye-oscar.png" tvg-id="eye-oscar",Eye Oscar
-http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/17065/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/17065/index.m3u8
-
-
-
-# Fresh
-
-#EXTINF:0 group-title="Fresh" tvg-logo="https://iptvx.one/picons/fresh-cinema.png" tvg-id="fresh-cinema",Fresh Cinema
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/19287/index.m3u8
-
-#EXTINF:0 group-title="Fresh" tvg-logo="https://iptvx.one/picons/fresh-comedy.png" tvg-id="fresh-comedy",Fresh Comedy
-#http://stream.mcquack.net/426/index.m3u8
-#http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/19289/index.m3u8
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/19289/index.m3u8
-
-#EXTINF:0 group-title="Fresh" tvg-logo="https://iptvx.one/picons/fresh-family.png" tvg-id="fresh-family",Fresh Family
-http://l7psy1ox.zyntras.top/iptv/C8HT2KRR3S43HX/19291/index.m3u8
-
-#EXTINF:0 group-title="Fresh" tvg-logo="https://iptvx.one/picons/fresh-vhs.png" tvg-id="fresh-vhs",Fresh Vhs
-http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/19293/index.m3u8
-#http://stream.mcquack.net/428/index.m3u8
-
-#EXTINF:0 tvg-rec="0",Fresh Cinema
-#EXTGRP:Fresh
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/19287/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Comedy
-#EXTGRP:Fresh
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/19289/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Premiere
-#EXTGRP:Fresh
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/19290/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Family
-#EXTGRP:Fresh
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/19291/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Rating
-#EXTGRP:Fresh
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/19292/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh VHS
-#EXTGRP:Fresh
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/19293/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Series
-#EXTGRP:Fresh
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/19295/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Horror
-#EXTGRP:Fresh
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/19296/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Adventure
-#EXTGRP:Fresh
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/19297/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Romantic
-#EXTGRP:Fresh
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/19298/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Russian
-#EXTGRP:Fresh
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/19299/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Soviet
-#EXTGRP:Fresh
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/19301/index.m3u8
-
-#EXTINF:0 tvg-rec="0",Fresh Cinema
-#EXTGRP:Fresh
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/19287/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Comedy
-#EXTGRP:Fresh
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/19289/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Premiere
-#EXTGRP:Fresh
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/19290/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Family
-#EXTGRP:Fresh
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/19291/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Rating
-#EXTGRP:Fresh
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/19292/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh VHS
-#EXTGRP:Fresh
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/19293/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Series
-#EXTGRP:Fresh
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/19295/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Horror
-#EXTGRP:Fresh
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/19296/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Adventure
-#EXTGRP:Fresh
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/19297/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Romantic
-#EXTGRP:Fresh
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/19298/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Russian
-#EXTGRP:Fresh
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/19299/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Thriller
-#EXTGRP:Fresh
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/19300/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Soviet
-#EXTGRP:Fresh
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/19301/index.m3u8
-
-#EXTINF:0 tvg-rec="0",Fresh Cinema
-#EXTGRP:Fresh
-http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19287/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Comedy
-#EXTGRP:Fresh
-http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19289/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Premiere
-#EXTGRP:Fresh
-http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19290/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Family
-#EXTGRP:Fresh
-http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19291/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Rating
-#EXTGRP:Fresh
-http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19292/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh VHS
-#EXTGRP:Fresh
-http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19293/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Fantastic
-#EXTGRP:Fresh
-http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19294/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Series
-#EXTGRP:Fresh
-http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19295/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Horror
-#EXTGRP:Fresh
-http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19296/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Romantic
-#EXTGRP:Fresh
-http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19298/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Russian
-#EXTGRP:Fresh
-http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19299/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Thriller
-#EXTGRP:Fresh
-http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19300/index.m3u8
-#EXTINF:0 tvg-rec="0",Fresh Soviet
-#EXTGRP:Fresh
-http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/19301/index.m3u8
-
-
-# Liberty
-#EXTINF:0 tvg-rec="0",Liberty DC FHD
-#EXTGRP:Liberty
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/15087/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Ужасы 4K
-#EXTGRP:Liberty
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/15088/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Триллеры 4K
-#EXTGRP:Liberty
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/15089/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Марвел FHD
-#EXTGRP:Liberty
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/15090/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Короткометражки FHD
-#EXTGRP:Liberty
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/15091/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Мелодрамы FHD
-#EXTGRP:Liberty
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/15095/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Боевики FHD
-#EXTGRP:Liberty
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/15096/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Liberty Микс 4K
-#EXTGRP:Liberty
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/15110/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Симпсоны FHD
-#EXTGRP:Liberty
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/15111/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Сваты FHD
-#EXTGRP:Liberty
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/15164/index.m3u8
-
-#EXTINF:0 tvg-rec="0",Liberty Комедии FHD
-#EXTGRP:Liberty
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/16054/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Сериалы FHD
-#EXTGRP:Liberty
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/16055/index.m3u8
-
-
-#EXTINF:0 tvg-rec="0",Liberty Liberty UKR 4K
-#EXTGRP:Liberty
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/18045/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty РусФильм 4K
-#EXTGRP:Liberty
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/18046/index.m3u8
-
-#EXTINF:0 tvg-rec="0",Liberty Куб 4K
-#EXTGRP:Liberty
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/18161/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Семейный 4K
-#EXTGRP:Liberty
-
-
-# MM
-
-
-#EXTINF:0 group-title="MM" tvg-logo="https://iptvx.one/picons/minimax-ussr-1941-1945.png" tvg-id="minimax-ussr-1941-1945",MM USSR 1941-1945
-http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/13018/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/13018/index.m3u8
-
-#EXTINF:0 group-title="MM" tvg-logo="https://iptvx.one/picons/minimax-kiberpunk.png" tvg-id="minimax-kiberpunk",MM Киберпанк
-http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/13036/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/13036/index.m3u8
-
-#EXTINF:0 group-title="MM" tvg-logo="https://iptvx.one/picons/minimax-kriminal.png" tvg-id="minimax-kriminal",MM Криминал
-http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/13039/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/13039/index.m3u8
-
-#EXTINF:0 group-title="MM" tvg-logo="https://iptvx.one/picons/minimax-ujastik.png" tvg-id="minimax-ujastik",MM Ужастик
-http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/13059/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/13059/index.m3u8
-
-#EXTINF:0 group-title="MM" tvg-logo="https://iptvx.one/picons/minimax-fantastika.png" tvg-id="minimax-fantastika",MM Фантастика
-http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/13062/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/13062/index.m3u8
-
-#EXTINF:0 group-title="MM" tvg-logo="https://iptvx.one/picons/minimax-fobija.png" tvg-id="minimax-fobija",MM Фобия
-http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/13063/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/13063/index.m3u8
-
-
-
-# PG
-
-
-
-#EXTINF:0 group-title="PG" tvg-logo="https://iptvx.one/picons/premium-hd.png" tvg-id="premium-hd",PG Premium HD
-#http://bde.online24.pm/play/7145/F6E1DD42544DD10/video.m3u8
-#http://85bf102f.kazaktelekom.com/iptv/PV75VQNMKV69RQ/11095/index.m3u8
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/11095/index.m3u8
-
-#EXTINF:0 group-title="PG" tvg-logo="https://iptvx.one/picons/thriller-hd.png" tvg-id="thriller-hd",PG Thriller HD
-#http://33a28853.cbilant.com/iptv/HVGN6PEPMAXGE2R9NS99WXG4/11099/index.m3u8
-http://91ea1cae.edemist.com/iptv/YPYAYTZV9TYE5V/11099/index.m3u8
-
-#EXTINF:0 group-title="PG" tvg-logo="https://iptvx.one/picons/ussr-premieregroup.png" tvg-id="ussr-premieregroup",PG USSR HD
-http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/11102/index.m3u8
-#http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/11102/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/11102/index.m3u8
-
-
-#EXTINF:0 group-title="PG" tvg-logo="https://iptvx.one/picons/victory-hd.png" tvg-id="victory-hd",PG Victory HD
-#http://85bf102f.kazaktelekom.com/iptv/PV75VQNMKV69RQ/11097/index.m3u8
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/11097/index.m3u8
-
-#EXTINF:0 group-title="PG" tvg-logo="https://iptvx.one/picons/rukino-hd.png" tvg-id="rukino-hd",PG РуКино HD
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/11096/index.m3u8
-
-# VF
-
-#EXTINF:0 group-title="VF" tvg-logo="https://iptvx.one/picons/vf-adventure.png" tvg-id="vf-adventure",VF Adventure
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/10000/index.m3u8
-
-#EXTINF:0 group-title="VF" tvg-logo="https://iptvx.one/picons/vf-family.png" tvg-id="vf-family",VF Family
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/10004/index.m3u8
-#http://91ea1cae.edemist.com/iptv/YPYAYTZV9TYE5V/10004/index.m3u8
-
-#EXTINF:0 group-title="VF" tvg-logo="https://iptvx.one/picons/vf-fantastic.png" tvg-id="vf-fantastic",VF Fantastic
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/11121/index.m3u8
-
-#EXTINF:0 group-title="VF" tvg-logo="https://iptvx.one/picons/vf-fantasy.png" tvg-id="vf-fantasy",VF Fantasy
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/10005/index.m3u8
-
-#EXTINF:0 group-title="VF" tvg-logo="https://iptvx.one/picons/vf-mystic.png" tvg-id="vf-mystic",VF Mystic
-http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/10007/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/10007/index.m3u8
-
-#EXTINF:0 group-title="VF" tvg-logo="https://iptvx.one/picons/vf-thrilr.png" tvg-id="vf-thrilr",VF Thriller
-http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/13089/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/13089/index.m3u8
-
-#EXTINF:0 group-title="VF" tvg-logo="https://iptvx.one/picons/vf-vhs.png" tvg-id="vf-vhs",VF VHS
-http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/10009/index.m3u8
-#http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/10009/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/10009/index.m3u8
-
-#EXTINF:0 group-title="VF" tvg-logo="https://iptvx.one/picons/vf-belarusfilm.png" tvg-id="vf-belarusfilm",VF Беларусьфильм
-
-#EXTINF:0 group-title="VF" tvg-logo="https://iptvx.one/picons/vf-boevik.png" tvg-id="vf-boevik",VF Боевик
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/10087/index.m3u8
-
-#EXTINF:0 group-title="VF" tvg-logo="https://iptvx.one/picons/vf-voennye.png" tvg-id="vf-voennye",VF Военные
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/10082/index.m3u8
-
-
-#EXTINF:0 group-title="VF" tvg-logo="https://iptvx.one/picons/vf-graindhaus.png" tvg-id="vf-graindhaus",VF Граиндхаус
-http://hy4dzynk.rostelekom.xyz/iptv/QXRPSB7GMN4VWW/14158/index.m3u8
-
-#EXTINF:0 group-title="VF" tvg-logo="https://iptvx.one/picons/vf-uzhasy.png" tvg-id="vf-uzhasy-vhs",VF Ужасы VHS
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/10010/index.m3u8
-
-#EXTINF:0 group-title="VF" tvg-logo="https://iptvx.one/picons/vf-filmy-sssr.png" tvg-id="vf-filmy-sssr",VF Фильмы СССР
-
-http://b1d98e28.amazzin.pw/iptv/CN5Y444G9H77QSKXU2V6SEW7/10085/index.m3u8
-#http://85bf102f.kazaktelekom.com/iptv/PV75VQNMKV69RQ/10085/index.m3u8
-
-
-
-
-# Viju
-
-
-#EXTINF:0 group-title="Viju" tvg-logo="https://iptvx.one/picons/vip-megahit.png" tvg-id="vip-megahit",Megahit
-http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/201/index.m3u8
-#http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/201/index.m3u8
-#http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/201/index.m3u8
-
-#EXTINF:0 group-title="Viju" tvg-logo="https://iptvx.one/picons/tv1000.png" tvg-id="tv1000",TV 1000
-http://185.121.1.163:8083/TV1000/index.m3u8
-
-#EXTINF:0 group-title="Viju" tvg-logo="https://iptvx.one/picons/tv1000-action.png" tvg-id="tv1000-action",TV 1000 Action
-#http://86f624624.amazzin.pw/iptv/2795X4UAMFQ29D/6386/index.m3u8
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/131/index.m3u8
-
-#EXTINF:0 group-title="Viju" tvg-logo="https://iptvx.one/picons/viju-tv1000-novella.png" tvg-id="viju-tv1000-novella",TV 1000 Новелла
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/2002/index.m3u8
-
-#EXTINF:0 group-title="Viju" tvg-logo="https://iptvx.one/picons/tv1000-russkoe-kino.png" tvg-id="tv1000-russkoe-kino",TV 1000 Русское кино
-http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
-
-
-
-# Yosso TV
-
-
-#EXTINF:0 group-title="Yosso TV" tvg-logo="https://iptvx.one/picons/c-comedy.png" tvg-id="c-comedy",Yosso TV C-Comedy
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/16151/index.m3u8
-#http://91ea1cae.edemist.com/iptv/YPYAYTZV9TYE5V/16151/index.m3u8
-#http://tekif05g.velstraso.top/iptv/DH73W9LE59XCGF/16151/index.m3u8
-
-#EXTINF:0 group-title="Yosso TV" tvg-logo="https://iptvx.one/picons/c-history.png" tvg-id="c-history",Yosso TV C-History
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/18139/index.m3u8
-#http://91ea1cae.edemist.com/iptv/YPYAYTZV9TYE5V/18139/index.m3u8
-
-#EXTINF:0 group-title="Yosso TV" tvg-logo="https://iptvx.one/picons/c-holiday.png" tvg-id="c-holiday",Yosso TV C-Holiday
-
-#EXTINF:0 group-title="Yosso TV" tvg-logo="https://iptvx.one/picons/c-inquest.png" tvg-id="c-inquest",Yosso TV C-Inquest
-
-#EXTINF:0 group-title="Yosso TV" tvg-logo="https://iptvx.one/picons/c-live.png" tvg-id="c-live",Yosso TV C-Live
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/19436/index.m3u8
-#http://91ea1cae.edemist.com/iptv/YPYAYTZV9TYE5V/19436/index.m3u8
-
-#EXTINF:0 group-title="Yosso TV" tvg-logo="https://iptvx.one/picons/c-marvel.png" tvg-id="c-marvel",Yosso TV C-Marvel
-http://dda3aa01fc.edemist.com/iptv/KSKRCX75EL4VFTSHWYUKQUGB/16051/index.m3u8
-#http://91ea1cae.edemist.com/iptv/YPYAYTZV9TYE5V/16051/index.m3u8
-
-
-# Z!
-
-#EXTGRP:Z!
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/31715/index.m3u8
-#EXTINF:0 tvg-rec="0",Z!History HD
-#EXTGRP:Z!
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/31695/index.m3u8
-#EXTINF:0 tvg-rec="0",Z!Biography HD
-#EXTGRP:Z!
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/31697/index.m3u8
-#EXTINF:0 tvg-rec="0",Z!Military HD
-#EXTGRP:Z!
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/31696/index.m3u8
-#EXTINF:0 tvg-rec="0",Z!Adventure HD
-#EXTGRP:Z!
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/31698/index.m3u8
-#EXTINF:0 tvg-rec="0",Z!Detective HD
-#EXTGRP:Z!
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/31699/index.m3u8
-#EXTINF:0 tvg-rec="0",Z!Family HD
-#EXTGRP:Z!
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/31701/index.m3u8
-#EXTINF:0 tvg-rec="0",Z!Drama HD
-#EXTGRP:Z!
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/31700/index.m3u8
-#EXTINF:0 tvg-rec="0",Z!Fantasy HD
-#EXTGRP:Z!
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/31703/index.m3u8
-#EXTINF:0 tvg-rec="0",Z!Russian HD
-#EXTGRP:Z!
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/31704/index.m3u8
-#EXTINF:0 tvg-rec="0",Z!Science HD
-#EXTGRP:Z!
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/31705/index.m3u8
-#EXTINF:0 tvg-rec="0",Z!Fun HD
-#EXTGRP:Z!
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/31706/index.m3u8
-#EXTINF:0 tvg-rec="0",Z!Fantastic HD
-#EXTGRP:Z!
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/31702/index.m3u8
-#EXTINF:0 tvg-rec="0",Z!Thriller HD
-#EXTGRP:Z!
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/31693/index.m3u8
-#EXTINF:0 tvg-rec="0",Z!Action HD
-#EXTGRP:Z!
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/31694/index.m3u8
 
 #Проверка
 
