@@ -10,6 +10,22 @@
 #https://rus.epg.team/3.1.xml
 #http://iptv-content.rv77.pw/epg.xml.gz
 
+
+#http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/XWFNFMU9X8QEMX
+#http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/UAUWK5VWZA3LSZW4ULE98FTW
+#http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/AQ6XNYBP9ZMSPN
+#http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/GR7E6CW6C7XSQL3R36FTRRWW
+#http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E4U2DGXEHR9YCA
+#http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/QXRPSB7GMN4VWW
+#http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/DDW9HTKX2X2QPM
+#http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/RHWTLUP2GTDLZDGKNWU2UGBN
+#https://11.hls.gd/ch3852/mono.m3u8?token=grafandreas30.v2_rAFOzxnEohuaQV8Ru7-8pJ_rFGrILakylO0pldXyYXjshBGxg-8yLc8ixRoBW8o-w5VHkwmQj4MA-rLUWHA
+#https://taptv.space/channel/3F26FC483AA52ED116
+#
+
+
+
+
 #EXTINF:-1 group-title="🔅 Основные" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="pervy",Первый канал orig
 https://taptv.space/channel/3F26FC483AA52ED116/5956904716.m3u8
 #EXTINF:-1 group-title="🔅 Основные" catchup="shift" catchup-days="7",Первый канал
@@ -5035,6 +5051,1465 @@ http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/31693/index.m3u8
 #EXTGRP:кино 2
 
 http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/31694/index.m3u8
+
+
+
+
+#EXTINF:0 tvg-rec="0",VF Вестерн
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31553/index.m3u8
+#EXTINF:0 tvg-rec="0",Viasat Kino World orig
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31447/index.m3u8
+#EXTINF:0 tvg-rec="0",KinoLiving
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16018/index.m3u8
+#EXTINF:0 tvg-rec="0",Vesna HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2037/index.m3u8
+#EXTINF:0 tvg-rec="0",9-1-1 HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2049/index.m3u8
+#EXTINF:0 tvg-rec="0",Sumiko HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2163/index.m3u8
+#EXTINF:0 tvg-rec="7",Лавстори HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2034/index.m3u8
+#EXTINF:0 tvg-rec="3",Советская киноклассика HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2146/index.m3u8
+#EXTINF:0 tvg-rec="3",HOT Cinema Family HD IL
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2151/index.m3u8
+#EXTINF:0 tvg-rec="7",Viju TV1000 Новелла HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2002/index.m3u8
+#EXTINF:0 tvg-rec="0",Мосфильм. Золотая коллекция +4 HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17022/index.m3u8
+#EXTINF:0 tvg-rec="3",VHS-ка HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/5006/index.m3u8
+#EXTINF:0 tvg-rec="0",Viasat Serial HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17056/index.m3u8
+#EXTINF:0 tvg-rec="0",.black HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/20019/index.m3u8
+#EXTINF:0 tvg-rec="0",.sci-fi HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/20020/index.m3u8
+#EXTINF:0 tvg-rec="0",Scream HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/20021/index.m3u8
+#EXTINF:0 tvg-rec="0",Shot TV HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/20022/index.m3u8
+#EXTINF:0 tvg-rec="0",4ever Drama HD UA
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17051/index.m3u8
+#EXTINF:0 tvg-rec="0",NOW Series HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15102/index.m3u8
+#EXTINF:0 tvg-rec="0",FilmZone Plus HD EE
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/20025/index.m3u8
+#EXTINF:0 tvg-rec="0",Duo 3 HD LT
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/20026/index.m3u8
+#EXTINF:0 tvg-rec="0",Turkish Dramas 3 HD IL
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14220/index.m3u8
+#EXTINF:0 tvg-rec="0",Turkish Dramas 2 HD IL
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14208/index.m3u8
+#EXTINF:0 tvg-rec="0",Turkish Dramas Plus HD IL
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14207/index.m3u8
+#EXTINF:0 tvg-rec="0",Citrus Holiday
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16089/index.m3u8
+#EXTINF:0 tvg-rec="3",VF Счастливы Вместе
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/9242/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Бесстыжие
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10075/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Два с половиной человека
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10062/index.m3u8
+#EXTINF:0 tvg-rec="0",VF С новым годом!
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15524/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Ёлки
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14222/index.m3u8
+#EXTINF:0 tvg-rec="0",VF New Year
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15522/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Новогодний
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17035/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Гарри Поттер
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14230/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Карточный домик
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14221/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Секс в большом городе
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14224/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Disney Movie
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15010/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Теория большого взрыва
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15009/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Владимир Высоцкий 
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10066/index.m3u8
+#EXTINF:0 tvg-rec="0",FX
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/6516/index.m3u8
+#EXTINF:0 tvg-rec="3",FX Life
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/9232/index.m3u8
+#EXTINF:0 tvg-rec="0",BOX M.Serial HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19280/index.m3u8
+#EXTINF:0 tvg-rec="0",BOX Serial HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19281/index.m3u8
+#EXTINF:0 tvg-rec="0",BCU TruMotion HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17054/index.m3u8
+#EXTINF:0 tvg-rec="7",Viju TV1000 Русское
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/101/index.m3u8
+#EXTINF:0 tvg-rec="0",FX HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19216/index.m3u8
+#EXTINF:0 tvg-rec="3",FX Comedy HD PL
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/6107/index.m3u8
+#EXTINF:0 tvg-rec="3",Cinemax Hits HD US
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/6152/index.m3u8
+#EXTINF:0 tvg-rec="7",Ностальгия
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/102/index.m3u8
+#EXTINF:0 tvg-rec="7",СТС Love
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/103/index.m3u8
+#EXTINF:0 tvg-rec="7",.sci-fi
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/110/index.m3u8
+#EXTINF:0 tvg-rec="7",Киномикс
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/509/index.m3u8
+#EXTINF:0 tvg-rec="7",Киносемья
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/125/index.m3u8
+#EXTINF:0 tvg-rec="7",Родное Кино
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/126/index.m3u8
+#EXTINF:0 tvg-rec="7",Viju TV1000 Action
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/131/index.m3u8
+#EXTINF:0 tvg-rec="7",Кинохит
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/516/index.m3u8
+#EXTINF:0 tvg-rec="7",Amedia 2
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/510/index.m3u8
+#EXTINF:0 tvg-rec="7",Наше Новое Кино
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/517/index.m3u8
+#EXTINF:0 tvg-rec="7",ТВ 21
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/525/index.m3u8
+#EXTINF:0 tvg-rec="7",Кинокомедия
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/145/index.m3u8
+#EXTINF:0 tvg-rec="7",Индийское Кино
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/146/index.m3u8
+#EXTINF:0 tvg-rec="7",Киносерия
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/148/index.m3u8
+#EXTINF:0 tvg-rec="7",Русский иллюзион
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/547/index.m3u8
+#EXTINF:0 tvg-rec="7",Еврокино
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/549/index.m3u8
+#EXTINF:0 tvg-rec="7",Кинеко
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/550/index.m3u8
+#EXTINF:0 tvg-rec="7",Сапфир
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/553/index.m3u8
+#EXTINF:0 tvg-rec="7",Дом Кино
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/154/index.m3u8
+#EXTINF:0 tvg-rec="7",Amedia 1
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/554/index.m3u8
+#EXTINF:0 tvg-rec="7",Amedia Premium
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/555/index.m3u8
+#EXTINF:0 tvg-rec="7",Amedia Hit
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/556/index.m3u8
+#EXTINF:0 tvg-rec="7",Viju TV1000
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/132/index.m3u8
+#EXTINF:0 tvg-rec="7",Мужское Кино
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/164/index.m3u8
+#EXTINF:0 tvg-rec="7",Hollywood
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/557/index.m3u8
+#EXTINF:0 tvg-rec="7",.red
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/559/index.m3u8
+#EXTINF:0 tvg-rec="7",2x2
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/702/index.m3u8
+#EXTINF:0 tvg-rec="7",.black
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/708/index.m3u8
+#EXTINF:0 tvg-rec="7",Русский бестселлер
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/905/index.m3u8
+#EXTINF:0 tvg-rec="7",Русский роман
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/906/index.m3u8
+#EXTINF:0 tvg-rec="7",Русский детектив
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/907/index.m3u8
+#EXTINF:0 tvg-rec="7",Любимое Кино
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/722/index.m3u8
+#EXTINF:0 tvg-rec="7",Киносвидание
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/728/index.m3u8
+#EXTINF:0 tvg-rec="7",Кино ТВ
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/732/index.m3u8
+#EXTINF:0 tvg-rec="7",Комедия
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/733/index.m3u8
+#EXTINF:0 tvg-rec="0",Eye Cyber HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/20220/index.m3u8
+#EXTINF:0 tvg-rec="7",FAN
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/734/index.m3u8
+#EXTINF:0 tvg-rec="7",НТВ Хит
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/741/index.m3u8
+#EXTINF:0 tvg-rec="0",FAN HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16021/index.m3u8
+#EXTINF:0 tvg-rec="7",НТВ Сериал
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/744/index.m3u8
+#EXTINF:0 tvg-rec="7",НСТ
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/726/index.m3u8
+#EXTINF:0 tvg-rec="3",Индия
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/1001/index.m3u8
+#EXTINF:0 tvg-rec="7",Мир Сериала
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/856/index.m3u8
+#EXTINF:0 tvg-rec="7",Ретро
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2018/index.m3u8
+#EXTINF:0 tvg-rec="7",Иллюзион+
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2038/index.m3u8
+#EXTINF:0 tvg-rec="7",Феникс плюс Кино
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2039/index.m3u8
+#EXTINF:0 tvg-rec="3",.red HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2062/index.m3u8
+#EXTINF:0 tvg-rec="3",Киноман
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2121/index.m3u8
+#EXTINF:0 tvg-rec="3",Cinema
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/5051/index.m3u8
+#EXTINF:0 tvg-rec="3",Sky Atlantic HD DE
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2488/index.m3u8
+#EXTINF:0 tvg-rec="3",Sky Cinema Feelgood HD DE
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2489/index.m3u8
+#EXTINF:0 tvg-rec="3",Sky Krimi HD DE
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2491/index.m3u8
+#EXTINF:0 tvg-rec="3",Sky Arts HD DE
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2494/index.m3u8
+#EXTINF:0 tvg-rec="3",Кинозал 1 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2568/index.m3u8
+#EXTINF:0 tvg-rec="3",Кинозал 2 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2569/index.m3u8
+#EXTINF:0 tvg-rec="3",Кинозал 3 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2570/index.m3u8
+#EXTINF:0 tvg-rec="3",Кинозал 4 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2571/index.m3u8
+#EXTINF:0 tvg-rec="3",Кинозал 5 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2572/index.m3u8
+#EXTINF:0 tvg-rec="3",Кинозал 6 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2573/index.m3u8
+#EXTINF:0 tvg-rec="3",Зал 36 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2574/index.m3u8
+#EXTINF:0 tvg-rec="3",Зал 35 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2575/index.m3u8
+#EXTINF:0 tvg-rec="3",Зал 31 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2576/index.m3u8
+#EXTINF:0 tvg-rec="3",Зал 13 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/2579/index.m3u8
+#EXTINF:0 tvg-rec="3",Мосфильм. Золотая коллекция
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/6392/index.m3u8
+#EXTINF:0 tvg-rec="3",Trash HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/6396/index.m3u8
+#EXTINF:0 tvg-rec="3",M+ Acción ES
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/7065/index.m3u8
+#EXTINF:0 tvg-rec="3",M+ Comedia ES
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/7066/index.m3u8
+#EXTINF:0 tvg-rec="3",M+ Drama ES
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/7067/index.m3u8
+#EXTINF:0 tvg-rec="0",Премиальное HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/7222/index.m3u8
+#EXTINF:0 tvg-rec="0",RTL Passion HD DE
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/7230/index.m3u8
+#EXTINF:0 tvg-rec="0",Romance TV DE
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/7231/index.m3u8
+#EXTINF:0 tvg-rec="0",Киносемья HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/7244/index.m3u8
+#EXTINF:0 tvg-rec="0",Киносвидание HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/7245/index.m3u8
+#EXTINF:0 tvg-rec="0",Страшное HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/7247/index.m3u8
+#EXTINF:0 tvg-rec="0",Кинокомедия HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/7248/index.m3u8
+#EXTINF:0 tvg-rec="0",Киномикс HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/7249/index.m3u8
+#EXTINF:0 tvg-rec="0",Кинохит HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/7250/index.m3u8
+#EXTINF:0 tvg-rec="0",KinoJam 1 HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/7260/index.m3u8
+#EXTINF:0 tvg-rec="0",KinoJam 2 HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/7261/index.m3u8
+#EXTINF:0 tvg-rec="0",TVP Seriale HD PL
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/7281/index.m3u8
+#EXTINF:0 tvg-rec="0",Мосфильм. Золотая коллекция HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/7347/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Adventure
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10000/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Anime
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10001/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Cartoon
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10002/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Comedy
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10003/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Family
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10004/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Fantasy
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10005/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Melodrama
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10006/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Mystic
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10007/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Ужасы
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10008/index.m3u8
+#EXTINF:0 tvg-rec="7",VF VHS MIX
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10009/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Ужасы VHS
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10010/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Премьера
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10051/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Premiere
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10052/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Классика
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10053/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Classic
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10054/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Комедия
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10055/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Катастрофы
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10080/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Marvel
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10081/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Военные
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10082/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Наша победа
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10083/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Мосфильм
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10084/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Фильмы СССР
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10085/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Мультфильмы СССР
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10086/index.m3u8
+#EXTINF:0 tvg-rec="7",VF Боевик
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10087/index.m3u8
+#EXTINF:0 tvg-rec="7",FlixSnip HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10060/index.m3u8
+#EXTINF:0 tvg-rec="3",Shot TV
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/526/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11004/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan Top
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11005/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan Action
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11006/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan Thriller
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11007/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan Мелодрама
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11008/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan Marvel
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11009/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan Ужасы
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11010/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan Комедия
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11011/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan VHS
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11012/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan РуКино
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11013/index.m3u8
+#EXTINF:0 tvg-rec="7",CineMan Сваты
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11014/index.m3u8
+#EXTINF:0 tvg-rec="0",CineMan Катастрофы
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15106/index.m3u8
+#EXTINF:0 tvg-rec="0",CineMan Ментовские войны
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16063/index.m3u8
+#EXTINF:0 tvg-rec="0",CineMan ПёС + Лихач
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16064/index.m3u8
+#EXTINF:0 tvg-rec="0",CineMan Лесник
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16065/index.m3u8
+#EXTINF:0 tvg-rec="7",StrahTV The X-Files
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11055/index.m3u8
+#EXTINF:0 tvg-rec="7",StrahTV Интерны ТВ
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11060/index.m3u8
+#EXTINF:0 tvg-rec="7",StrahTV СССР
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11061/index.m3u8
+#EXTINF:0 tvg-rec="7",StrahTV Сваты
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11062/index.m3u8
+#EXTINF:0 tvg-rec="7",StrahTV Универ ТВ
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11063/index.m3u8
+#EXTINF:0 tvg-rec="7",PG USSR HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11102/index.m3u8
+#EXTINF:0 tvg-rec="0",PG VHS HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15000/index.m3u8
+#EXTINF:0 tvg-rec="0",VF TOP Series
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11116/index.m3u8
+#EXTINF:0 tvg-rec="0",VF VHS Cartoon
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11118/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Art house
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11119/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Detective
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11120/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Fantastic
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11121/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Оскар
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11122/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Малыш
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11123/index.m3u8
+#EXTINF:0 tvg-rec="0",TOP Великолепный Век HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13001/index.m3u8
+#EXTINF:0 tvg-rec="0",TOP 80 S HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13002/index.m3u8
+#EXTINF:0 tvg-rec="0",TOP BUDO HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13003/index.m3u8
+#EXTINF:0 tvg-rec="0",TOP Cinema HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13004/index.m3u8
+#EXTINF:0 tvg-rec="0",TOP USSR HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13005/index.m3u8
+#EXTINF:0 tvg-rec="0",TOP MIX HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13006/index.m3u8
+#EXTINF:0 tvg-rec="0",MM 007 HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13009/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Love HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13010/index.m3u8
+#EXTINF:0 tvg-rec="0",MM NewFilm 1 HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13011/index.m3u8
+#EXTINF:0 tvg-rec="0",MM NewFilm 2 HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13012/index.m3u8
+#EXTINF:0 tvg-rec="0",MM NewFilm 3 HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13013/index.m3u8
+#EXTINF:0 tvg-rec="0",MM NewFilm RU HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13014/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Rock HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13015/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Tom and Jerry HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13016/index.m3u8
+#EXTINF:0 tvg-rec="0",MM UFO HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13017/index.m3u8
+#EXTINF:0 tvg-rec="0",MM USSR 1941-1945 HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13018/index.m3u8
+#EXTINF:0 tvg-rec="0",MM USSR Комедия HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13019/index.m3u8
+#EXTINF:0 tvg-rec="0",MM USSR Мультфильм HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13020/index.m3u8
+#EXTINF:0 tvg-rec="0",MM USSR Сказки HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13021/index.m3u8
+#EXTINF:0 tvg-rec="0",MM USSR Драма HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13022/index.m3u8
+#EXTINF:0 tvg-rec="0",MM World Hits HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13023/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Агата Кристи HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13024/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Грайндхаус HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13025/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Honey HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13026/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Боевик Classic HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13027/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Боевик HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13028/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Вестерн HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13029/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Воронины HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13031/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Затмение HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13032/index.m3u8
+#EXTINF:0 tvg-rec="0",MM История HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13033/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Катастрофа HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13034/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Квартирник HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13035/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Киберпанк HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13036/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Комедия Classic HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13037/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Комедия HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13038/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Криминал HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13039/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Крутые 90-е HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13040/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Кунг-Фу HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13041/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Lesson HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13042/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Smile HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13043/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Мифология HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13044/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Нуар HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13045/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Ситком 2.0 HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13046/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Погружение HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13047/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Приключения HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13048/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Полицейский с Рублёвки HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13049/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Роскино HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13050/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Сваты HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13051/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Ситком HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13052/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Скорость HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13053/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Спорт HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13054/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Стивен Кинг HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13055/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Супергерои HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13056/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Flip UHD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13057/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Триллер HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13058/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Ужастик HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13059/index.m3u8
+#EXTINF:0 tvg-rec="0",MM USSR Приключения HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13060/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Синематограф HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13061/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Фантастика HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13062/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Фобия HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13063/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Walt Disney HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13064/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Live Planet HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13095/index.m3u8
+#EXTINF:0 tvg-rec="0",MM USSR Детектив HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13096/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Семейный 1 HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13097/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Семейный 2 HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13098/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Ужасы HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13099/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Ужасы Classic HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14128/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Celebrity HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16084/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Classic HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16085/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Драма HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16086/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Сваты
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13080/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Солдаты
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13081/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Тайны следствия
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13082/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Воронины
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13083/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Универ
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13084/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Series
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13085/index.m3u8
+#EXTINF:0 tvg-rec="0",VF След
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13086/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Сериал
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13087/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Мыльные оперы
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13088/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Thriller
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13089/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Индия
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13090/index.m3u8
+#EXTINF:0 tvg-rec="0",VF История
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13091/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Comics
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13092/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Криминал
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13093/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Клиника
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/13094/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Луи де Фюнес
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17000/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Чернобыль
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17001/index.m3u8
+#EXTINF:0 tvg-rec="0",VF The X-Files
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17002/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Сверхъестественное
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17003/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Леонид Гайдай
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17004/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Американская история ужасов
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17005/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Друзья
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17006/index.m3u8
+#EXTINF:0 tvg-rec="0",VF СашаТаня
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17008/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Джеки Чан
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17009/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Наша Раша
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17010/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Привет из 90х
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17011/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Эльдар Рязанов
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17012/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Универ новая общага
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17013/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Ходячие мертвецы
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17014/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Реальные пацаны
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17015/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Доктор Хаус
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17016/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Без цензуры
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17017/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Городок
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18097/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Comedy Woman
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18101/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Игра престолов
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18119/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Одесская киностудия
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18120/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Ленфильм
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18121/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Киностудия им. Горького
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18122/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Рижская киностудия
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18123/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Свердловская киностудия
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18124/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Беларусьфильм
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18125/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Однажды в России
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19286/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Netflix
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19427/index.m3u8
+#EXTINF:0 tvg-rec="0",VF HBO
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19428/index.m3u8
+#EXTINF:0 tvg-rec="0",Z!Channel HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14134/index.m3u8
+#EXTINF:0 tvg-rec="0",Z!Comedy HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14135/index.m3u8
+#EXTINF:0 tvg-rec="0",Z!Crime HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14136/index.m3u8
+#EXTINF:0 tvg-rec="0",Z!Horror HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14137/index.m3u8
+#EXTINF:0 tvg-rec="0",Yosso TV Grand
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14171/index.m3u8
+#EXTINF:0 tvg-rec="0",Yosso TV VHS
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14172/index.m3u8
+#EXTINF:0 tvg-rec="0",Yosso TV Русские Фильмы
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14174/index.m3u8
+#EXTINF:0 tvg-rec="0",Yosso TV Советские Фильмы
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14175/index.m3u8
+#EXTINF:0 tvg-rec="0",Yosso TV New Кино
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14177/index.m3u8
+#EXTINF:0 tvg-rec="0",Yosso TV Music Hits
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14179/index.m3u8
+#EXTINF:0 tvg-rec="0",Yosso TV Трагичное
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14219/index.m3u8
+#EXTINF:0 tvg-rec="0",Yosso TV Забавное
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14234/index.m3u8
+#EXTINF:0 tvg-rec="0",Yosso TV Ковбойское
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14235/index.m3u8
+#EXTINF:0 tvg-rec="0",Yosso TV Best
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14236/index.m3u8
+#EXTINF:0 tvg-rec="0",Yosso TV Adrenaline
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15105/index.m3u8
+#EXTINF:0 tvg-rec="0",Yosso TV Thriller
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15168/index.m3u8
+#EXTINF:0 tvg-rec="0",Yosso TV Oblivion
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15509/index.m3u8
+#EXTINF:0 tvg-rec="0",Yosso TV Adventure
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15510/index.m3u8
+#EXTINF:0 tvg-rec="0",Yosso TV Мелодрама
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19434/index.m3u8
+#EXTINF:0 tvg-rec="0",Yosso TV Netflix
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/20163/index.m3u8
+#EXTINF:0 tvg-rec="0",Yosso TV Disney
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/20164/index.m3u8
+#EXTINF:0 tvg-rec="0",Yosso TV Best 60fps
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/20165/index.m3u8
+#EXTINF:0 tvg-rec="0",Citrus Comedy
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16151/index.m3u8
+#EXTINF:0 tvg-rec="0",Citrus Inquest
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16152/index.m3u8
+#EXTINF:0 tvg-rec="0",Citrus History
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18139/index.m3u8
+#EXTINF:0 tvg-rec="0",Твое ТВ HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/14229/index.m3u8
+#EXTINF:0 tvg-rec="0",BCU Media HD OLD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15024/index.m3u8
+#EXTINF:0 tvg-rec="0",BCU Marvel HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15025/index.m3u8
+#EXTINF:0 tvg-rec="0",BCU Comedy HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15026/index.m3u8
+#EXTINF:0 tvg-rec="0",BCU Reality OLD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16083/index.m3u8
+#EXTINF:0 tvg-rec="0",BCU Survival OLD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17020/index.m3u8
+#EXTINF:0 tvg-rec="0",BCU Romantic OLD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18052/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty DC FHD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15087/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Ужасы 4K
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15088/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Триллеры 4K
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15089/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Марвел FHD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15090/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Короткометражки FHD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15091/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Мелодрамы FHD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15095/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Боевики FHD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15096/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Кино Микс 4K
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15110/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Симпсоны FHD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15111/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Сваты FHD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15164/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Южный Парк FHD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16053/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Комедии FHD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16054/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Сериалы FHD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16055/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Кино ENG 4K
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17060/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Мульт ENG 4K
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17061/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Мульт UKR 4K
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18044/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Кино UKR 4K
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18045/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty РусФильм 4K
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18046/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Мульт 4K
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18051/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Индия 4K
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18160/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Куб 4K
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18161/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Семейный 4K
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18178/index.m3u8
+#EXTINF:0 tvg-rec="0",CineMan Скорая Помощь
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15100/index.m3u8
+#EXTINF:0 tvg-rec="0",CineMan Симпсоны
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15101/index.m3u8
+#EXTINF:0 tvg-rec="0",CineMan MiniSeries
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19437/index.m3u8
+#EXTINF:0 tvg-rec="0",MS Prisons HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15137/index.m3u8
+#EXTINF:0 tvg-rec="0",MS Toons HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15138/index.m3u8
+#EXTINF:0 tvg-rec="0",MS Magic 4K
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16143/index.m3u8
+#EXTINF:0 tvg-rec="0",MS Young Blood HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16147/index.m3u8
+#EXTINF:0 tvg-rec="0",MS Animated HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17024/index.m3u8
+#EXTINF:0 tvg-rec="0",Citrus Marvel
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16051/index.m3u8
+#EXTINF:0 tvg-rec="0",Citrus Cartoon
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16050/index.m3u8
+#EXTINF:0 tvg-rec="0",Fresh Cinema
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19287/index.m3u8
+#EXTINF:0 tvg-rec="0",Fresh Kids
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19288/index.m3u8
+#EXTINF:0 tvg-rec="0",Fresh Comedy
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19289/index.m3u8
+#EXTINF:0 tvg-rec="0",Fresh Premiere
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19290/index.m3u8
+#EXTINF:0 tvg-rec="0",Fresh Family
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19291/index.m3u8
+#EXTINF:0 tvg-rec="0",Fresh Rating
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19292/index.m3u8
+#EXTINF:0 tvg-rec="0",Fresh VHS
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19293/index.m3u8
+#EXTINF:0 tvg-rec="0",Fresh Fantastic
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19294/index.m3u8
+#EXTINF:0 tvg-rec="0",Fresh Series
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19295/index.m3u8
+#EXTINF:0 tvg-rec="0",Fresh Horror
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19296/index.m3u8
+#EXTINF:0 tvg-rec="0",Fresh Adventure
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19297/index.m3u8
+#EXTINF:0 tvg-rec="0",Fresh Romantic
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19298/index.m3u8
+#EXTINF:0 tvg-rec="0",Fresh Russian
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19299/index.m3u8
+#EXTINF:0 tvg-rec="0",Fresh Thriller
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19300/index.m3u8
+#EXTINF:0 tvg-rec="0",Fresh Soviet
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19301/index.m3u8
+#EXTINF:0 tvg-rec="0",Cine+ Classic HD FR
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17039/index.m3u8
+#EXTINF:0 tvg-rec="0",Eye Media HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17064/index.m3u8
+#EXTINF:0 tvg-rec="0",Eye Oscar HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17065/index.m3u8
+#EXTINF:0 tvg-rec="0",Eye Frozen HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17066/index.m3u8
+#EXTINF:0 tvg-rec="0",Eye Criminal HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17067/index.m3u8
+#EXTINF:0 tvg-rec="0",Eye Modern HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17068/index.m3u8
+#EXTINF:0 tvg-rec="0",Start Air HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18036/index.m3u8
+#EXTINF:0 tvg-rec="0",Magic Karate HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18061/index.m3u8
+#EXTINF:0 tvg-rec="0",Magic VHS HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18062/index.m3u8
+#EXTINF:0 tvg-rec="0",Magic Comedy HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18063/index.m3u8
+#EXTINF:0 tvg-rec="0",Magic Disney HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18064/index.m3u8
+#EXTINF:0 tvg-rec="0",Magic Thriller HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18065/index.m3u8
+#EXTINF:0 tvg-rec="0",Magic Action HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18066/index.m3u8
+#EXTINF:0 tvg-rec="0",Magic Galaxy HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18067/index.m3u8
+#EXTINF:0 tvg-rec="0",Magic Horror HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18068/index.m3u8
+#EXTINF:0 tvg-rec="0",Magic Family HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18170/index.m3u8
+#EXTINF:0 tvg-rec="0",Magic Love HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18171/index.m3u8
+#EXTINF:0 tvg-rec="0",Tviksel Кино 1 HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18069/index.m3u8
+#EXTINF:0 tvg-rec="0",Tviksel Кино 2 HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18070/index.m3u8
+#EXTINF:0 tvg-rec="0",Tviksel Кино 1 International
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18071/index.m3u8
+#EXTINF:0 tvg-rec="0",Tviksel Военное кино HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18072/index.m3u8
+#EXTINF:0 tvg-rec="0",Tviksel Детское кино HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18073/index.m3u8
+#EXTINF:0 tvg-rec="0",Tviksel Детское кино International
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18074/index.m3u8
+#EXTINF:0 tvg-rec="0",Зал 1 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18126/index.m3u8
+#EXTINF:0 tvg-rec="0",Зал 2 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18127/index.m3u8
+#EXTINF:0 tvg-rec="0",Зал 3 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18128/index.m3u8
+#EXTINF:0 tvg-rec="0",Зал 4 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18129/index.m3u8
+#EXTINF:0 tvg-rec="0",Зал 5 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18130/index.m3u8
+#EXTINF:0 tvg-rec="0",Зал 6 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18131/index.m3u8
+#EXTINF:0 tvg-rec="0",Зал 7 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18132/index.m3u8
+#EXTINF:0 tvg-rec="0",Зал 8 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18133/index.m3u8
+#EXTINF:0 tvg-rec="0",Знание ТВ
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18134/index.m3u8
+#EXTINF:0 tvg-rec="0",Зал 10 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18135/index.m3u8
+#EXTINF:0 tvg-rec="0",Зал 11 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18136/index.m3u8
+#EXTINF:0 tvg-rec="0",Зал 12 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18137/index.m3u8
+#EXTINF:0 tvg-rec="0",Миллет HD (Крым)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19258/index.m3u8
+#EXTINF:0 tvg-rec="0",BOX Franchise HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19274/index.m3u8
+#EXTINF:0 tvg-rec="0",BOX Hybrid HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19275/index.m3u8
+#EXTINF:0 tvg-rec="0",BOX Anime HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19276/index.m3u8
+#EXTINF:0 tvg-rec="0",BOX Gangster HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19277/index.m3u8
+#EXTINF:0 tvg-rec="0",BOX Oscar HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19278/index.m3u8
+#EXTINF:0 tvg-rec="0",BOX Memory HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19279/index.m3u8
+#EXTINF:0 tvg-rec="0",BOX Game HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19284/index.m3u8
+#EXTINF:0 tvg-rec="0",BOX Spy HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19285/index.m3u8
+#EXTINF:0 tvg-rec="0",BOX Travel HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19418/index.m3u8
+#EXTINF:0 tvg-rec="0",BOX Western HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19419/index.m3u8
+#EXTINF:0 tvg-rec="0",BOX Zombie HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19420/index.m3u8
+#EXTINF:0 tvg-rec="0",BOX Cyber HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19421/index.m3u8
+#EXTINF:0 tvg-rec="0",PG Insomnia HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19398/index.m3u8
+#EXTINF:0 tvg-rec="0",MYTV
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19407/index.m3u8
+#EXTINF:0 tvg-rec="0",MYTV 2
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19408/index.m3u8
+#EXTINF:0 tvg-rec="0",MYTV HIT
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19410/index.m3u8
+#EXTINF:0 tvg-rec="0",MYTV 3
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19411/index.m3u8
+#EXTINF:0 tvg-rec="0",MM OldSchool HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19413/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Family Guy HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19414/index.m3u8
+#EXTINF:0 tvg-rec="0",Citrus Live HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19436/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Кинофестиваль HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31621/index.m3u8
+#EXTINF:0 tvg-rec="0",CineMan Криминальные Сериалы
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31626/index.m3u8
+#EXTINF:0 tvg-rec="0",CineMan Комедийные Сериалы
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31628/index.m3u8
+#EXTINF:0 tvg-rec="0",CineMan Фитнес
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31629/index.m3u8
+#EXTINF:0 tvg-rec="0",Magic Russian HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31630/index.m3u8
+#EXTINF:0 tvg-rec="0",VeleS 60fps
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31637/index.m3u8
+#EXTINF:0 tvg-rec="0",VeleS Киноплёнка
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31638/index.m3u8
+#EXTINF:0 tvg-rec="0",VeleS Киносерия
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31640/index.m3u8
+#EXTINF:0 tvg-rec="0",VeleS Premiere
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31641/index.m3u8
+#EXTINF:0 tvg-rec="0",VeleS Страшное
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31642/index.m3u8
+#EXTINF:0 tvg-rec="0",VeleS СССР
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31643/index.m3u8
+#EXTINF:0 tvg-rec="0",VeleS Movie Hits
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31644/index.m3u8
+#EXTINF:0 tvg-rec="0",BOX Apocalypse HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31655/index.m3u8
+#EXTINF:0 tvg-rec="0",BCU Russia 90s HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31658/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Мульт UKR FHD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31659/index.m3u8
+#EXTINF:0 tvg-rec="0",Liberty Кино UKR FHD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31660/index.m3u8
+#EXTINF:0 tvg-rec="0",Z!Thriller HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31693/index.m3u8
+#EXTINF:0 tvg-rec="0",Z!Action HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31694/index.m3u8
+#EXTINF:0 tvg-rec="0",Z!Adventure HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31698/index.m3u8
+#EXTINF:0 tvg-rec="0",Z!Detective HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31699/index.m3u8
+#EXTINF:0 tvg-rec="0",Z!Drama HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31700/index.m3u8
+#EXTINF:0 tvg-rec="0",Z!Family HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31701/index.m3u8
+#EXTINF:0 tvg-rec="0",Z!Fantastic HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31702/index.m3u8
+#EXTINF:0 tvg-rec="0",Z!Fantasy HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31703/index.m3u8
+#EXTINF:0 tvg-rec="0",Z!Russian HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31704/index.m3u8
+#EXTINF:0 tvg-rec="0",Z!Fun HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31706/index.m3u8
+#EXTINF:0 tvg-rec="0",StrahTV Байки из склепа
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31711/index.m3u8
+#EXTINF:0 tvg-rec="0",StrahTV Громовы
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31712/index.m3u8
+#EXTINF:0 tvg-rec="0",StrahTV Коломбо
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31713/index.m3u8
+#EXTINF:0 tvg-rec="0",StrahTV Кинодром HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31714/index.m3u8
+#EXTINF:0 tvg-rec="0",StrahTV Однажды в милиции
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31715/index.m3u8
+#EXTINF:0 tvg-rec="0",StrahTV Ольга HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31718/index.m3u8
+#EXTINF:0 tvg-rec="0",StrahTV Репка HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31719/index.m3u8
+#EXTINF:0 tvg-rec="0",StrahTV Страх 2.0 HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31720/index.m3u8
+#EXTINF:0 tvg-rec="0",StrahTV Фантастика 2.0 HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31722/index.m3u8
+#EXTINF:0 tvg-rec="0",Calle 13 HD ES
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31836/index.m3u8
+#EXTINF:0 tvg-rec="0",M+ Drama HD ES
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31866/index.m3u8
+#EXTINF:0 tvg-rec="0",M+ Acción HD ES
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31868/index.m3u8
+#EXTINF:0 tvg-rec="0",M+ Comedia HD ES
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31869/index.m3u8
+#EXTINF:0 tvg-rec="0",M+ Cine Español HD ES
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31870/index.m3u8
+#EXTINF:0 tvg-rec="0",M+ Estrenos HD ES
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31872/index.m3u8
+#EXTINF:0 tvg-rec="0",Warner TV HD ES
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31873/index.m3u8
+#EXTINF:0 tvg-rec="0",AXN HD ES
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31877/index.m3u8
+#EXTINF:0 tvg-rec="0",SYFY HD ES
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31880/index.m3u8
+#EXTINF:0 tvg-rec="0",Atreseries HD ES
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31882/index.m3u8
+#EXTINF:0 tvg-rec="0",TCM HD ES
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31883/index.m3u8
+#EXTINF:0 tvg-rec="0",КиноСезон HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31889/index.m3u8
+#EXTINF:0 tvg-rec="0",Suspenso HD ES
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31906/index.m3u8
+#EXTINF:0 tvg-rec="0",КиноКульт HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31914/index.m3u8
+#EXTINF:0 tvg-rec="0",Госфильмофонд. Машина времени HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31929/index.m3u8
+#EXTINF:0 tvg-rec="0",VHS-ка Сериал HD
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31931/index.m3u8
+#EXTINF:0 tvg-rec="0",Saga TV
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/32103/index.m3u8
+#EXTINF:0 tvg-rec="0",Зал 20 (Триколор)
+#EXTGRP:кино 3
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/32107/index.m3u8
 
 
 
