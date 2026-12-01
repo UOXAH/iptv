@@ -2015,9 +2015,6 @@ http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede91
 #EXTINF:-1 tvg-id="ttv33072" tvg-name="- Ридли Скотт HD" catchup="default" catchup-source="http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/4089/stream.m3u8?utc=${start}&lutc=${timestamp}" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/TUQrFAS563OiVuqqefnPClty2ZYnbt.png",- Ридли Скотт HD
 #EXTGRP:SuzuS TV
 http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/4089/stream.m3u8
-#EXTINF:-1 tvg-id="ttv32953" tvg-name="- Тинтобрассовский" catchup="default" catchup-source="http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/4000/stream.m3u8?utc=${start}&lutc=${timestamp}" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/UfPz3XstvhLqahuN0FOxj8wY3zFPli.png",- Тинтобрассовский
-#EXTGRP:SuzuS TV
-http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/4000/stream.m3u8
 #EXTINF:-1 tvg-id="ttv31871" tvg-name="-ACTION" catchup="default" catchup-source="http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3236/stream.m3u8?utc=${start}&lutc=${timestamp}" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/GNkyk3Y6ItRpu7Cv4GB96v6I1P3PaL.png",-ACTION
 #EXTGRP:SuzuS TV
 http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3236/stream.m3u8
@@ -2027,9 +2024,6 @@ http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede91
 #EXTINF:-1 tvg-id="ttv32931" tvg-name="-Beest Кун-фу-Карате+" catchup="default" catchup-source="http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3982/stream.m3u8?utc=${start}&lutc=${timestamp}" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/nc7z5NlZFhjasDRgB43bl0cQF96eSl.png",-Beest Кун-фу-Карате+
 #EXTGRP:SuzuS TV
 http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3982/stream.m3u8
-#EXTINF:-1 tvg-id="ttv31886" tvg-name="-BEETLES" catchup="default" catchup-source="http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3251/stream.m3u8?utc=${start}&lutc=${timestamp}" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/RPwRNbLZqBFAsWVL5nEstqrh8j0s8P.png",-BEETLES
-#EXTGRP:SuzuS TV
-http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3251/stream.m3u8
 #EXTINF:-1 tvg-id="ttv31746" tvg-name="-Cinema" catchup="default" catchup-source="http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3154/stream.m3u8?utc=${start}&lutc=${timestamp}" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/3WrnBRFR4SUScduTiKGuPmTXpXSWBx.png",-Cinema
 #EXTGRP:SuzuS TV
 http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3154/stream.m3u8
@@ -2297,12 +2291,7 @@ http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede91
 #EXTINF:-1 tvg-id="ttv33115" tvg-name="-Человек-паук HD" catchup="default" catchup-source="http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/4097/stream.m3u8?utc=${start}&lutc=${timestamp}" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/9KUbVYypHhcDqnye0PizSwfimXY7xT.png",-Человек-паук HD
 #EXTGRP:SuzuS TV
 http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/4097/stream.m3u8
-#EXTINF:-1 tvg-id="ttv31861" tvg-name="-Чернобыль" catchup="default" catchup-source="http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3240/stream.m3u8?utc=${start}&lutc=${timestamp}" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/nyg4SLdzOZVKr6PlQjUyyMMXjjrMnU.png",-Чернобыль
-#EXTGRP:SuzuS TV
-http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3240/stream.m3u8
-#EXTINF:-1 tvg-id="ttv32899" tvg-name="-Черный юмор" catchup="default" catchup-source="http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3928/stream.m3u8?utc=${start}&lutc=${timestamp}" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/ovoWi0HTo8pAzb6ro2yPDQn9Scikpx.png",-Черный юмор
-#EXTGRP:SuzuS TV
-http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3928/stream.m3u8
+
 
 
 #TTVRUN
