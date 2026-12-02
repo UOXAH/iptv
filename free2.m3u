@@ -1,4 +1,4 @@
- #EXTM3U x-tvg-url="http://iptvx.one/epg/epg.xml.gz,http://tapitv.com/ttv.xmltv.xml.gz"
+ #EXTM3U x-tvg-url="http://iptvx.one/epg/epg.xml.gz,http://tapitv.com/ttv.xmltv.xml.gz,http://epg.team/tvteam.xml.gz"
 
 #http://epg.one/epg.xml.gz
 #http://epg.it999.ru/epg2.xml.gz
