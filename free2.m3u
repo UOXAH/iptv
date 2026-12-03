@@ -645,12 +645,6 @@ http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede91
 #EXTINF:-1 tvg-id="ttv32594" tvg-name="- VHS Detective" catchup="default" catchup-source="http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3716/stream.m3u8?utc=${start}&lutc=${timestamp}" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/oyq9xtvWDvojcEOd91NI1xmG7uV2vr.png",- VHS Detective
 #EXTGRP:Колобок ТВ
 http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3716/stream.m3u8
-#EXTINF:-1 tvg-id="ttv32168" tvg-name="- VHS Fantastic" catchup="default" catchup-source="http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3406/stream.m3u8?utc=${start}&lutc=${timestamp}" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/hfgkqBtf6On0lTW8bhm6NMybyTYVp7.png",- VHS Fantastic
-#EXTGRP:Колобок ТВ
-http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3406/stream.m3u8
-#EXTINF:-1 tvg-id="ttv32169" tvg-name="- VHS Horror" catchup="default" catchup-source="http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3401/stream.m3u8?utc=${start}&lutc=${timestamp}" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/q0p9ZbMLc9yllCKAMipOy0CIrfrxis.png",- VHS Horror
-#EXTGRP:Колобок ТВ
-http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3401/stream.m3u8
 #EXTINF:-1 tvg-id="ttv32167" tvg-name="- VHS Melodrama" catchup="default" catchup-source="http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3405/stream.m3u8?utc=${start}&lutc=${timestamp}" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/mnazRprzmHOP04ERS3JTvyUNGOylsT.png",- VHS Melodrama
 #EXTGRP:Колобок ТВ
 http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3405/stream.m3u8
