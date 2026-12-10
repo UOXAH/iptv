@@ -195,14 +195,105 @@ https://taptv.space/channel/3F26FC483AA52ED116/1966321490.m3u8
 https://taptv.space/channel/3F26FC483AA52ED116/6359547316.m3u8
 
 
+#Эфирные
+
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="pervy",Первый канал
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=cUPJU--RkkEXwOrGIqbrOA&e=2096158984&scheme=https
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="tnt",ТНТ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=JoteGkdRLrOjBhEtAkfkdg&e=2096112077&scheme=https
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="ntv",НТВ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=lyY0rXnvtz8olUFxBtY2tQ&e=2096158984&scheme=https
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="5kanal-ru" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Пятый канал
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8?version=2
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="OTR",ОТР
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=N-p084O211w-yeNx9d6o-A&e=2096158991&scheme=https
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="tvcentr" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТВ Центр
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8?version=2
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="rentv" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",РЕН ТВ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8?version=2
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="sts" channelId="12" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",СТС
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8?version=2
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="spas",Спас
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/2bbfa9ebf9d79ade480d7281fcef1008/index.m3u8?s=223vavhVyjpX_Q3kFTwy5w&e=2096159002&scheme=https
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="domashny" channelId="21" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Домашний
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8?version=2
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="tv3-ru",ТВ-3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=OjvprOUolt0kTfD0WG0YsQ&e=2096112085&scheme=https
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="piatnica",Пятница!
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=U3O-5Hcmioz16A5LFq481w&e=2096112083&scheme=https
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="zvezda",Звезда
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/5ab908fccfac5bb43ef2b1e4182256b0/index.m3u8?s=y6zUf-WMKV3dBbjK6CQNPw&e=2096158992&scheme=https
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="mir",МИР
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/afef67d151b5a607dee1ef0aa299a52c/index.m3u8?s=up4nv8p9gCMpS2HDsovheA&e=2096158990&scheme=https
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="muztv",МУЗ-ТВ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=qF3__9DJu_xbjYvZLjsSfQ&e=2096158988&scheme=https
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="tnt4",ТНТ4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=R8ThxUQlrW1TcMxrEO-kPw&e=2096158986&scheme=https
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="yu",Ю
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?s=k1KkGothxHCCtCcZp5LZKg&e=2096158986&scheme=https
+
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="78kanal",Канал 78
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/bbf23277dbd0dd0e6a623526d4c3f8c9/index.m3u8?s=slJWrfxruVHrIKof4OolRA&e=2096159003&scheme=https
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="che",ЧЕ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/5bbff90167d1b1d88fda92376ec7a651/index.m3u8?s=GB54eiSTVJ9z_A0J30QBHQ&e=2096631228&scheme=https
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="rossia1",Россия 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/1040b0cf9fc6b4e0154ea0fc16c30af5/index.m3u8?s=b5RXWG0C-tXZvo-zZbSSKg&e=2096158983&scheme=https
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="rossia-24",Россия 24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/ad6ba2e9e587406b29978b861b7b7dd1/index.m3u8?s=oWiXPuByGNXEu2hKaaZS9A&e=2096158987&scheme=https
+
+#EXTINF:-1 group-title="Эфирные" tvg-id="kultura",Россия К
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/d0c0d69362edfbe706cb82d973439bb5/index.m3u8?s=1_MTU5areg1DLPLphZKSeg&e=2096158995&scheme=https
+
+
+
 # Общие
 
 #EXTINF:0 tvg-rec="7",Санкт-Петербург
 #EXTGRP:Общие
 http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/715/index.m3u8
-#EXTINF:0 tvg-rec="7",Санкт-Петербург
-#EXTGRP:Общие
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/715/index.m3u8
 #EXTINF:0 tvg-rec="7",Санкт-Петербург
 #EXTGRP:Общие
 http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/715/index.m3u8
@@ -218,12 +309,6 @@ http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/204/index.m3u8
 #EXTINF:0 tvg-rec="7",Первый канал
 #EXTGRP:Общие
 http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/127/index.m3u8
-#EXTINF:0 tvg-rec="0",Первый канал UHD
-#EXTGRP:Общие
-http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/19241/index.m3u8
-#EXTINF:0 tvg-rec="0",Первый канал UHD
-#EXTGRP:Общие
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/19241/index.m3u8
 #EXTINF:0 tvg-rec="0",Первый канал HD orig
 #EXTGRP:Общие
 http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/7253/index.m3u8
@@ -236,12 +321,6 @@ http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/205/index.m3u8
 #EXTINF:0 tvg-rec="0",Россия 1 HD orig
 #EXTGRP:Общие
 http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/7252/index.m3u8
-#EXTINF:0 tvg-rec="0",Россия 1 UHD
-#EXTGRP:Общие
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/19242/index.m3u8
-#EXTINF:0 tvg-rec="0",Россия 1 HD 50
-#EXTGRP:Общие
-http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/15133/index.m3u8
 #EXTINF:0 tvg-rec="7",Россия К
 #EXTGRP:Общие
 http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/505/index.m3u8
