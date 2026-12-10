@@ -329,12 +329,6 @@ http://176.118.197.101/Rossiya24/index.m3u8
 #EXTINF:0 tvg-rec="3",НТВ orig
 #EXTGRP:Общие
 http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/9203/index.m3u8
-#EXTINF:0 tvg-rec="0",НТВ UHD
-#EXTGRP:Общие
-http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/19405/index.m3u8
-#EXTINF:0 tvg-rec="0",НТВ UHD
-#EXTGRP:Общие
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/19405/index.m3u8
 #EXTINF:0 tvg-rec="3",НТВ HD orig
 #EXTGRP:Общие
 http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/9028/index.m3u8
@@ -347,27 +341,12 @@ http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/501/index.m3u8
 #EXTINF:0 tvg-rec="3",ТНТ
 #EXTGRP:Общие
 http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/502/index.m3u8
-#EXTINF:0 tvg-rec="3",ТНТ HD
-#EXTGRP:Общие
-http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/237/index.m3u8
 #EXTINF:0 tvg-rec="3",РЕН ТВ orig
 #EXTGRP:Общие
 http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/9205/index.m3u8
 #EXTINF:0 tvg-rec="3",РЕН ТВ HD orig
 #EXTGRP:Общие
 http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/9002/index.m3u8
-#EXTINF:0 tvg-rec="0",РЕН ТВ UHD
-#EXTGRP:Общие
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/19404/index.m3u8
-#EXTINF:0 tvg-rec="7",РЕН ТВ HD
-#EXTGRP:Общие
-http://wm1uwyls.virelloso.top/iptv/DXKZDUR2EG3TKMER79DVB7TK/2024/index.m3u8
-#EXTINF:0 tvg-rec="7",РЕН ТВ
-#EXTGRP:Общие
-http://wm1uwyls.virelloso.top/iptv/DXKZDUR2EG3TKMER79DVB7TK/128/index.m3u8
-#EXTINF:0 tvg-rec="3",ТВ-3 orig
-#EXTGRP:Общие
-http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/508/index.m3u8
 #EXTINF:0 tvg-rec="3",ТВ-3 HD
 #EXTGRP:Общие
 http://wm1uwyls.virelloso.top/iptv/DXKZDUR2EG3TKMER79DVB7TK/5033/index.m3u8
@@ -387,9 +366,6 @@ http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/520/index.m3u8
 #EXTINF:0 tvg-rec="7",Пятый канал
 #EXTGRP:Общие
 http://wm1uwyls.virelloso.top/iptv/DXKZDUR2EG3TKMER79DVB7TK/112/index.m3u8
-#EXTINF:0 tvg-rec="7",Пятый канал
-#EXTGRP:Общие
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/112/index.m3u8
 #EXTINF:0 tvg-rec="0",Мир HD
 #EXTGRP:Общие
 http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/15119/index.m3u8
@@ -423,9 +399,6 @@ http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/514/index.m3u8
 #EXTINF:0 tvg-rec="0",Домашний HD
 #EXTGRP:Общие
 http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/15116/index.m3u8
-#EXTINF:0 tvg-rec="7",Домашний
-#EXTGRP:Общие
-http://592e2c7a.kazaktelekom.com/iptv/Q99YS3GDGRVKQ3THV8RMV5WU/514/index.m3u8
 #EXTINF:0 tvg-rec="0",Звезда Плюс HD
 #EXTGRP:Общие
 http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/19230/index.m3u8
@@ -438,36 +411,18 @@ http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/9098/index.m3u8
 #EXTINF:0 tvg-rec="7",Че!
 #EXTGRP:Общие
 http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/513/index.m3u8
-#EXTINF:0 tvg-rec="3",Че! orig
-#EXTGRP:Общие
-http://592e2c7a.kazaktelekom.com/iptv/Q99YS3GDGRVKQ3THV8RMV5WU/513/index.m3u8
-#EXTINF:0 tvg-rec="3",Пятница! HD
-#EXTGRP:Общие
-http://592e2c7a.kazaktelekom.com/iptv/Q99YS3GDGRVKQ3THV8RMV5WU/5031/index.m3u8
 #EXTINF:0 tvg-rec="7",Пятница!
 #EXTGRP:Общие
 http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/503/index.m3u8
 #EXTINF:0 tvg-rec="3",Пятница! orig
 #EXTGRP:Общие
 http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/503/index.m3u8
-#EXTINF:0 tvg-rec="7",Суббота!
-#EXTGRP:Общие
-http://592e2c7a.kazaktelekom.com/iptv/Q99YS3GDGRVKQ3THV8RMV5WU/826/index.m3u8
-#EXTINF:0 tvg-rec="7",360
-#EXTGRP:Общие
-http://592e2c7a.kazaktelekom.com/iptv/Q99YS3GDGRVKQ3THV8RMV5WU/825/index.m3u8
 #EXTINF:0 tvg-rec="7",Успех
 #EXTGRP:Общие
 http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/2041/index.m3u8
 #EXTINF:0 tvg-rec="7",Кто есть кто
 #EXTGRP:Общие
 http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/2042/index.m3u8
-#EXTINF:0 tvg-rec="3",Открытый мир
-#EXTGRP:Общие
-http://592e2c7a.kazaktelekom.com/iptv/Q99YS3GDGRVKQ3THV8RMV5WU/2078/index.m3u8
-#EXTINF:0 tvg-rec="3",Загородный
-#EXTGRP:Общие
-http://592e2c7a.kazaktelekom.com/iptv/Q99YS3GDGRVKQ3THV8RMV5WU/2099/index.m3u8
 #EXTINF:0 tvg-rec="3",КВН ТВ orig
 #EXTGRP:Общие
 http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/9108/index.m3u8
@@ -492,31 +447,26 @@ http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/9209/index.m3u8
 
 
 
-#EXTINF:0,Первый канал HD
-#EXTGRP:Сваты
-http://nl01.plink-pile.ch/128/index.m3u8?token=mFYDC4cScXy9ZS
-
 #EXTINF:0,Сваты 1
 #EXTGRP:Сваты
 http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/11014/index.m3u8
+
 #EXTINF:0,Сваты 2
 #EXTGRP:Сваты
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/13051/index.m3u8
+http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/13051/index.m3u8
+
 #EXTINF:0,Сваты 3
 #EXTGRP:Сваты
-http://ef30fdfc.edmonst.net/iptv/ZV95TXZEDG5S49/15164/index.m3u8
+http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/11014/index.m3u8
+
 #EXTINF:0,Сваты 4
 #EXTGRP:Сваты
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/DBCQZVNTEKV3PM/11014/index.m3u8
+http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/15164/index.m3u8
+
 #EXTINF:0,Сваты 5
 #EXTGRP:Сваты
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/DBCQZVNTEKV3PM/11047/index.m3u8
-#EXTINF:0,Сваты 6
-#EXTGRP:Сваты
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/DBCQZVNTEKV3PM/13080/index.m3u8
-#EXTINF:0,Сваты 7
-#EXTGRP:Сваты
-http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3040/stream.m3u8
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/11062/index.m3u8
+
 #EXTINF:0,Сваты 8
 #EXTGRP:Сваты
 http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3075/stream.m3u8
@@ -526,75 +476,18 @@ https://taptv.space/channel/3F26FC483AA52ED116/7585251794.m3u8
 
 # Новостные
 
-#EXTINF:0 tvg-rec="0",Известия HD
-#EXTGRP:Новостные
-http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/18039/index.m3u8
-#EXTINF:0 tvg-rec="7",Известия
-#EXTGRP:Новостные
-http://592e2c7a.kazaktelekom.com/iptv/Q99YS3GDGRVKQ3THV8RMV5WU/2008/index.m3u8
-#EXTINF:0 tvg-rec="3",Известия orig
-#EXTGRP:Новостные
-http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/2008/index.m3u8
-#EXTINF:0 tvg-rec="0",Известия HD
-#EXTGRP:Новостные
-http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/18039/index.m3u8
-#EXTINF:0 tvg-rec="0",Россия 1 UHD
-#EXTGRP:Новостные
-http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/19242/index.m3u8
-#EXTINF:0 tvg-rec="0",РТР Планета
-#EXTGRP:Новостные
-http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/18042/index.m3u8
-#EXTINF:0 tvg-rec="0",РБК HD
-#EXTGRP:Новостные
-http://592e2c7a.kazaktelekom.com/iptv/Q99YS3GDGRVKQ3THV8RMV5WU/106/index.m3u8
 #EXTINF:0 tvg-rec="7",Россия 24
 #EXTGRP:Новостные
 http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/507/index.m3u8
 #EXTINF:0 tvg-rec="0",Россия 24 HD
 #EXTGRP:Новостные
 http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/15412/index.m3u8
-#EXTINF:0 tvg-rec="7",Россия 24
-#EXTGRP:Новостные
-http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/507/index.m3u8
-#EXTINF:0 tvg-rec="0",Россия 24 HD
-#EXTGRP:Новостные
-http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/15412/index.m3u8
-#EXTINF:0 tvg-rec="7",Москва 24
-#EXTGRP:Новостные
-http://592e2c7a.kazaktelekom.com/iptv/Q99YS3GDGRVKQ3THV8RMV5WU/523/index.m3u8
-#EXTINF:0 tvg-rec="7",Москва 24
-#EXTGRP:Новостные
-http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/523/index.m3u8
 #EXTINF:0 tvg-rec="3",Москва 24 orig
 #EXTGRP:Новостные
 http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/9218/index.m3u8
-#EXTINF:0 tvg-rec="3",Мир 24 HD
-#EXTGRP:Новостные
-http://592e2c7a.kazaktelekom.com/iptv/Q99YS3GDGRVKQ3THV8RMV5WU/2107/index.m3u8
-#EXTINF:0 tvg-rec="7",Мир 24
-#EXTGRP:Новостные
-http://592e2c7a.kazaktelekom.com/iptv/Q99YS3GDGRVKQ3THV8RMV5WU/712/index.m3u8
-#EXTINF:0 tvg-rec="7",Мир 24
-#EXTGRP:Новостные
-http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/712/index.m3u8
-#EXTINF:0 tvg-rec="7",Euronews Россия
-#EXTGRP:Новостные
-http://592e2c7a.kazaktelekom.com/iptv/Q99YS3GDGRVKQ3THV8RMV5WU/828/index.m3u8
-#EXTINF:0 tvg-rec="7",Euronews Россия
-#EXTGRP:Новостные
-http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/828/index.m3u8
 #EXTINF:0 tvg-rec="3",Euronews Россия orig
 #EXTGRP:Новостные
 http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/9215/index.m3u8
-#EXTINF:0 tvg-rec="3",Мир 24 HD orig
-#EXTGRP:Новостные
-http://592e2c7a.kazaktelekom.com/iptv/Q99YS3GDGRVKQ3THV8RMV5WU/712/index.m3u8
-#EXTINF:0 tvg-rec="3",Мир 24 orig
-#EXTGRP:Новостные
-http://592e2c7a.kazaktelekom.com/iptv/Q99YS3GDGRVKQ3THV8RMV5WU/2107/index.m3u8
-#EXTINF:0 tvg-rec="3",RT News orig
-#EXTGRP:Новостные
-http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/9220/index.m3u8
 #EXTINF:0 tvg-rec="0",360 Новости
 #EXTGRP:Новостные
 http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/32070/index.m3u8
@@ -607,12 +500,6 @@ http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/825/index.m3u8
 #EXTINF:0 tvg-rec="0",Deutsche Welle Russian
 #EXTGRP:Новостные
 http://kewp9gy1.vexiumis.top/iptv/FGEK8CXV989CP8/32084/index.m3u8
-#EXTINF:0 tvg-rec="3",RT
-#EXTGRP:Новостные
-http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/840/index.m3u8
-#EXTINF:0 tvg-rec="3",CNN International Europe
-#EXTGRP:Новостные
-http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/842/index.m3u8
 #EXTINF:0 tvg-rec="3",Центральное телевидение
 #EXTGRP:Новостные
 http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/2064/index.m3u8
@@ -624,19 +511,21 @@ http://ultxov4g.streamoras.top/iptv/V5LQDM4CPUCC2C/18038/index.m3u8
 
 
 #EXTINF:0 tvg-rec="0" group-title="Теория большого взрыва",VF Теория большого взрыва 1
-http://63441366.ottolok.net/iptv/EBBDX25MF7G6MC/15009/index.m3u8
+http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/15009/index.m3u8
+
 #EXTINF:-1 group-title="Теория большого взрыва" tvg-rec="0",Теория большого взрыва 2
-http://507150e0.akadatel.com/iptv/WRLQF4Y3ZTUGDHEWA8U9T7XY/15009/index.m3u8
+http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/15009/index.m3u8
+
 #EXTINF:0 tvg-rec="0",Теория большого взрыва 3
 #EXTGRP:Теория большого взрыва
-http://592e2c7a.kazaktelekom.com/iptv/Q99YS3GDGRVKQ3THV8RMV5WU/15009/index.m3u8
+http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15009/index.m3u8
 #EXTINF:0 group-title="Теория большого взрыва" tvg-id="7276" tvg-logo="http://epg.one/img2/7276.png" tvg-rec="0",Теория большого взрыва 4
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/DBCQZVNTEKV3PM/15009/index.m3u8
+
 #EXTINF:0 group-title="Теория большого взрыва" tvg-id="7279" tvg-logo="http://epg.one/img2/7279.png" tvg-rec="0",Теория большого взрыва 5
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/DBCQZVNTEKV3PM/15009/index.m3u8
+
 #EXTINF:-1 group-title="Теория большого взрыва" tvg-id="ttv31530" tvg-name="Теория Большого Взрыва 6" catchup="default" catchup-source="http://streamer.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3027/stream.m3u8?utc=${start}&lutc=${timestamp}" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/QyiTvBWUy2wWWCsS6Be4URJuzGNqyb.png",Теория Большого Взрыва 6
 #EXTGRP:Теория большого взрыва
-http://592e2c7a.kazaktelekom.com/iptv/Q99YS3GDGRVKQ3THV8RMV5WU/15009/index.m3u8
+
 #EXTINF:-1 tvg-id="ttv31981" tvg-name="Теория большого взрыва 7" catchup="default" catchup-source="http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3460/stream.m3u8?utc=${start}&lutc=${timestamp}" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/7CH62SrhPoPmt555JvJlnYjejLzLKl.png",Теория Большого Взрыва 7
 #EXTGRP:Теория большого взрыва
 http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/15009/index.m3u8
@@ -647,19 +536,19 @@ http://nl.hls.gd/ch3900/mono.m3u8?token=masco.v2_tfMf4gm-cBfSVkljRDWXiBhKf5bSYue
 #EXTGRP:Теория большого взрыва
 https://bl.rutube.ru/livestream/f6a3656e5ef574982994ddf2e5003341/index.m3u8?s=p8sqO2JZJ6QnRvlmph6YRQ&e=2093390366&scheme=https
 #EXTINF:-1 tvg-id="Гарри Поттер" group-title="Теория большого взрыва" tvg-logo="https://i.ibb.co/4R8vrk8W/image-27.png",Гарри Поттер 2
-http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/14230/index.m3u8
+
 #EXTINF:0 tvg-rec="0" group-title="Теория большого взрыва",Гарри Поттер 3
 #EXTGRP:Теория большого взрыва
-http://b1d98e28.amazzin.pw/iptv/CN5Y444G9H77QSKXU2V6SEW7/14230/index.m3u8
+
 #EXTINF:0 tvg-rec="0",Гарри Поттер 5
 #EXTGRP:Теория большого взрыва
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/14230/index.m3u8
+
 #EXTINF:0 tvg-rec="0",Гарри Поттер 6
 #EXTGRP:Теория большого взрыва
-http://ahz1seig.lunexas.top/iptv/5PEDN3VA439B8KTVXUL7LXBR/14230/index.m3u8
+
 #EXTINF:-1 tvg-id="ttv32382" tvg-name="Гарри Поттер 11" catchup="default" catchup-source="http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3779/stream.m3u8?utc=${start}&lutc=${timestamp}" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/ISNN7EhxCwEUAMTtKg02KTNfesIY3y.png",Гарри Поттер 7
 #EXTGRP:Теория большого взрыва
-http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3779/stream.m3u8
+
 #EXTINF:-1 tvg-name="ВСЕЛЕННАЯ ГАРРИ ПОТТЕРА" tvg-logo="https://i.pinimg.com/736x/f6/52/c6/f652c68dba9c7266c85651afe8657901.jpg", ВСЕЛЕННАЯ ГАРРИ ПОТТЕРА
 #EXTGRP:Теория большого взрыва
 https://bl.rutube.ru/livestream/f6a3656e5ef574982994ddf2e5003341/index.m3u8?s=N6pIx7Fi--1aRyMicxiNYA&e=2087898209&scheme=https
@@ -668,13 +557,13 @@ https://bl.rutube.ru/livestream/f6a3656e5ef574982994ddf2e5003341/index.m3u8?s=N6
 http://janina123.ucomist.net/iptv/RB4GVHV8NDC7NCZZXEBQ2DAG/18119/index.m3u8
 #EXTINF:0 tvg-id="ch3768" tvg-name="TVPlay Игра Престолов HD" tvg-logo="http://hls.gd/images/chIcons/3768.png" tvg-rec="3", TVPlay Игра Престолов 2
 #EXTGRP:Теория большого взрыва
-http://592e2c7a.kazaktelekom.com/iptv/Q99YS3GDGRVKQ3THV8RMV5WU/18119/index.m3u8
+
 #EXTINF:0 group-title="Теория большого взрыва" tvg-id="6323" tvg-logo="http://epg.one/img2/6323.png" tvg-rec="0",VF Игра престолов 3
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/DBCQZVNTEKV3PM/18119/index.m3u8
+
 #EXTINF:0 group-title="Теория большого взрыва" tvg-rec="0",VF Игра престолов 4
 http://015a040b.amazzin.pw/iptv/GNSMY33GSDZVFV22UV3TF2YB/18119/index.m3u8
 #EXTINF:0 group-title="Теория большого взрыва" tvg-rec="0",VF Игра престолов 5
-https://16.hls.gd/ch3926/mono.m3u8?token=skynex.v2_pjhyZKHRfIwW5VJTRIyoptqcloMYcEBd3snlq7toJDRR1TD7LAhXINCaxzhN9LWJMwOUUL517g&nostub=1
+
 #EXTINF:-1 group-title="Теория большого взрыва",Властелин колец 1
 https://bl.rutube.ru/livestream/6f99d2a36810a41acc8f66af25441ae3/index.m3u8?s=H-JEA4j7eacMe_OeHeLrPA&e=2093390366&scheme=https
 #EXTINF:-1 tvg-name="ВСЕЛЕННАЯ ЗВЕЗДНЫХ ВОЙН" tvg-logo="https://i.pinimg.com/736x/fc/e7/0f/fce70f99809f656e2ef741107ce7d84f.jpg", ВСЕЛЕННАЯ ЗВЕЗДНЫХ ВОЙН
@@ -693,7 +582,7 @@ https://bl.rutube.ru/livestream/31cd70d4054fbbde3b169d9a6972515c/index.m3u8?s=AM
 https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3988.m3u8
 #EXTINF:-1 tvg-id="ttv32757" tvg-name="Десятое королевство" catchup="default" catchup-source="http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3868/stream.m3u8?utc=${start}&lutc=${timestamp}" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/CZpVTvNOn6XLSyDiaPYbzJoYG9Z1LP.png",Десятое королевство
 #EXTGRP:Теория большого взрыва
-http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede9182b/3868/stream.m3u8
+
 
 
 
@@ -3147,300 +3036,6 @@ http://streamer-proxy-ru-18.enchart.one/42/0d30c195ac2372512043d1cacbe1442bede91
 
 
 
-#EXTINF:0 group-title="Кино" tvg-id="566" tvg-logo="http://epg.one/img2/566.png" tvg-rec="7",Кинопремьера HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/224/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="566" tvg-logo="http://epg.one/img2/566.png" tvg-rec="3",Кинопремьера HD orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9020/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="542" tvg-logo="http://epg.one/img2/542.png" tvg-rec="0",Кинохит HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/7250/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="542" tvg-logo="http://epg.one/img2/542.png" tvg-rec="7",Кинохит
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/516/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="542" tvg-logo="http://epg.one/img2/542.png" tvg-rec="3",Кинохит orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9128/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="644" tvg-logo="http://epg.one/img2/644.png" tvg-rec="0",Киномикс HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/7249/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="644" tvg-logo="http://epg.one/img2/644.png" tvg-rec="7",Киномикс
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/509/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="644" tvg-logo="http://epg.one/img2/644.png" tvg-rec="3",Киномикс orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9126/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="1584" tvg-logo="http://epg.one/img2/1584.png" tvg-rec="0",Мужское Кино HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/10045/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="1584" tvg-logo="http://epg.one/img2/1584.png" tvg-rec="3",Мужское Кино HD orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9138/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="1584" tvg-logo="http://epg.one/img2/1584.png" tvg-rec="7",Мужское Кино
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/164/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="987" tvg-logo="http://epg.one/img2/987.png" tvg-rec="0",Киносемья HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/7244/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="987" tvg-logo="http://epg.one/img2/987.png" tvg-rec="3",Киносемья HD orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9228/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="987" tvg-logo="http://epg.one/img2/987.png" tvg-rec="7",Киносемья
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/125/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="821" tvg-logo="http://epg.one/img2/821.png" tvg-rec="0",Кинокомедия HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/7248/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="821" tvg-logo="http://epg.one/img2/821.png" tvg-rec="3",Кинокомедия orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9231/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="821" tvg-logo="http://epg.one/img2/821.png" tvg-rec="7",Кинокомедия
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/145/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="462" tvg-logo="http://epg.one/img2/462.png" tvg-rec="0",Киносвидание HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/7245/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="462" tvg-logo="http://epg.one/img2/462.png" tvg-rec="3",Киносвидание orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9238/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="462" tvg-logo="http://epg.one/img2/462.png" tvg-rec="7",Киносвидание
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/728/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="485" tvg-logo="http://epg.one/img2/485.png" tvg-rec="0",Наше Новое Кино HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/19231/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="485" tvg-logo="http://epg.one/img2/485.png" tvg-rec="3",Наше Новое Кино orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9230/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="485" tvg-logo="http://epg.one/img2/485.png" tvg-rec="7",Наше Новое Кино
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/517/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="799" tvg-logo="http://epg.one/img2/799.png" tvg-rec="0",Киносерия HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/19229/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="799" tvg-logo="http://epg.one/img2/799.png" tvg-rec="7",Киносерия
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/148/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="799" tvg-logo="http://epg.one/img2/799.png" tvg-rec="3",Киносерия orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9132/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="2493" tvg-logo="http://epg.one/img2/2493.png" tvg-rec="3",Киноужас HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/2056/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="2493" tvg-logo="http://epg.one/img2/2493.png" tvg-rec="3",Киноужас HD orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9033/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="2309" tvg-logo="http://epg.one/img2/2309.png" tvg-rec="3",Шокирующее HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/6299/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="2309" tvg-logo="http://epg.one/img2/2309.png" tvg-rec="3",Шокирующее HD orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9004/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="2857" tvg-logo="http://epg.one/img2/2857.png" tvg-rec="0",Страшное HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/7247/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="518" tvg-logo="http://epg.one/img2/518.png" tvg-rec="7",НСТ
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/726/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="518" tvg-logo="http://epg.one/img2/518.png" tvg-rec="3",НСТ orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9148/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="1588" tvg-logo="http://epg.one/img2/1588.png" tvg-rec="7",Остросюжетное HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/904/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="1588" tvg-logo="http://epg.one/img2/1588.png" tvg-rec="3",Остросюжетное HD orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9044/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="2732" tvg-logo="http://epg.one/img2/2732.png" tvg-rec="3",Премиальное FHD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/2410/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="2732" tvg-logo="http://epg.one/img2/2732.png" tvg-rec="0",Премиальное HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/7222/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="2732" tvg-logo="http://epg.one/img2/2732.png" tvg-rec="0",Премиальное HD orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/10044/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="2732" tvg-logo="http://epg.one/img2/2732.png" tvg-rec="0",Премиальное HD 50
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/10017/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="2832" tvg-logo="http://epg.one/img2/2832.png" tvg-rec="3",Блокбастер HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/2436/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="2832" tvg-logo="http://epg.one/img2/2832.png" tvg-rec="3",Блокбастер HD orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9087/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="7844" tvg-logo="http://epg.one/img2/7844.png" tvg-rec="0",Криминальное HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/14033/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="2833" tvg-logo="http://epg.one/img2/2833.png" tvg-rec="3",Хит HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/2438/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="2833" tvg-logo="http://epg.one/img2/2833.png" tvg-rec="3",Хит HD orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9090/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="1037" tvg-logo="http://epg.one/img2/1037.png" tvg-rec="3",Кино ТВ HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/2097/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="1037" tvg-logo="http://epg.one/img2/1037.png" tvg-rec="3",Кино ТВ HD orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9051/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="1037" tvg-logo="http://epg.one/img2/1037.png" tvg-rec="7",Кино ТВ
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/732/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="1037" tvg-logo="http://epg.one/img2/1037.png" tvg-rec="3",Кино ТВ orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9244/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="1013" tvg-logo="http://epg.one/img2/1013.png" tvg-rec="7",Viju+ Premiere HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/202/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="1013" tvg-logo="http://epg.one/img2/1013.png" tvg-rec="3",Viju+ Premiere HD orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/5079/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="1012" tvg-logo="http://epg.one/img2/1012.png" tvg-rec="7",Viju+ Megahit HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/201/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="1012" tvg-logo="http://epg.one/img2/1012.png" tvg-rec="3",Viju+ Megahit HD orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/5081/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="1011" tvg-logo="http://epg.one/img2/1011.png" tvg-rec="7",Viju+ Comedy HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/200/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="1011" tvg-logo="http://epg.one/img2/1011.png" tvg-rec="3",Viju+ Comedy HD orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/5080/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="2838" tvg-logo="http://epg.one/img2/2838.png" tvg-rec="3",Viju+ Serial HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/2443/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="2838" tvg-logo="http://epg.one/img2/2838.png" tvg-rec="3",Viju+ Serial HD orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9245/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="127" tvg-logo="http://epg.one/img2/127.png" tvg-rec="3",Viju TV1000 HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/6387/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="127" tvg-logo="http://epg.one/img2/127.png" tvg-rec="3",Viju TV1000 HD orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9058/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="127" tvg-logo="http://epg.one/img2/127.png" tvg-rec="7",Viju TV1000
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/132/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="127" tvg-logo="http://epg.one/img2/127.png" tvg-rec="3",Viju TV1000 orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9235/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="125" tvg-logo="http://epg.one/img2/125.png" tvg-rec="3",Viju TV1000 Action HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/6386/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="125" tvg-logo="http://epg.one/img2/125.png" tvg-rec="3",Viju TV1000 Action HD orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9057/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="125" tvg-logo="http://epg.one/img2/125.png" tvg-rec="3",Viju TV1000 Action orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9229/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="125" tvg-logo="http://epg.one/img2/125.png" tvg-rec="7",Viju TV1000 Action
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/131/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="267" tvg-logo="http://epg.one/img2/267.png" tvg-rec="0",Viju TV1000 Русское HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/6388/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="267" tvg-logo="http://epg.one/img2/267.png" tvg-rec="0",Viju TV1000 Русское HD orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9059/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="267" tvg-logo="http://epg.one/img2/267.png" tvg-rec="7",Viju TV1000 Русское
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/101/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="267" tvg-logo="http://epg.one/img2/267.png" tvg-rec="0",Viju TV1000 Русское orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9227/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="7944" tvg-logo="http://epg.one/img2/7944.png" tvg-rec="0",Viasat Kino Action
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/12024/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="2834" tvg-logo="http://epg.one/img2/2834.png" tvg-rec="3",Кинопоказ HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/2439/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="2834" tvg-logo="http://epg.one/img2/2834.png" tvg-rec="3",Кинопоказ HD orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9092/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="2831" tvg-logo="http://epg.one/img2/2831.png" tvg-rec="3",Наш Кинопоказ HD
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/2434/index.m3u8
-
-#EXTINF:0 group-title="Кино" tvg-id="2831" tvg-logo="http://epg.one/img2/2831.png" tvg-rec="3",Наш Кинопоказ HD orig
-
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/KEWRMEPMCDQHC5ZY9X2MYQDS/9086/index.m3u8
-
-
-
 
 
 # Кино
@@ -3610,27 +3205,6 @@ http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/6107/index.m3u8
 #EXTINF:0 tvg-rec="3",Cinemax Hits HD US
 #EXTGRP:кино 1
 http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/6152/index.m3u8
-#EXTINF:0 tvg-rec="7",Ностальгия
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/102/index.m3u8
-#EXTINF:0 tvg-rec="7",СТС Love
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/103/index.m3u8
-#EXTINF:0 tvg-rec="7",.sci-fi
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/110/index.m3u8
-#EXTINF:0 tvg-rec="7",Киномикс
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/509/index.m3u8
-#EXTINF:0 tvg-rec="7",Киносемья
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/125/index.m3u8
-#EXTINF:0 tvg-rec="7",Родное Кино
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/126/index.m3u8
-#EXTINF:0 tvg-rec="7",Viju TV1000 Action
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/131/index.m3u8
 #EXTINF:0 tvg-rec="7",Кинохит
 #EXTGRP:кино 1
 http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/516/index.m3u8
@@ -3688,9 +3262,6 @@ http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/557/index.m3u8
 #EXTINF:0 tvg-rec="7",.red
 #EXTGRP:кино 1
 http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/559/index.m3u8
-#EXTINF:0 tvg-rec="7",2x2
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/702/index.m3u8
 #EXTINF:0 tvg-rec="7",.black
 #EXTGRP:кино 1
 http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/708/index.m3u8
@@ -3760,27 +3331,7 @@ http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/2121/index.m3u8
 #EXTINF:0 tvg-rec="3",Cinema
 #EXTGRP:кино 1
 http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/5051/index.m3u8
-#EXTINF:0 tvg-rec="3",Sky Cinema HD DE
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/2484/index.m3u8
-#EXTINF:0 tvg-rec="3",Sky Cinema Highlights HD DE
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/2485/index.m3u8
-#EXTINF:0 tvg-rec="3",Sky Atlantic HD DE
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/2488/index.m3u8
-#EXTINF:0 tvg-rec="3",Sky Cinema Family HD DE
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/2489/index.m3u8
-#EXTINF:0 tvg-rec="3",Sky Cinema Classics HD DE
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/2490/index.m3u8
-#EXTINF:0 tvg-rec="3",Sky Krimi HD DE
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/2491/index.m3u8
-#EXTINF:0 tvg-rec="3",Sky Arts HD DE
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/2494/index.m3u8
+
 #EXTINF:0 tvg-rec="3",Кинозал 1 (Триколор)
 #EXTGRP:кино 1
 http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/2568/index.m3u8
@@ -3820,42 +3371,6 @@ http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/2579/index.m3u8
 #EXTINF:0 tvg-rec="3",Мосфильм. Золотая коллекция
 #EXTGRP:кино 1
 http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/6392/index.m3u8
-#EXTINF:0 tvg-rec="3",Trash HD
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/6396/index.m3u8
-#EXTINF:0 tvg-rec="3",M+ Acción ES
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/7065/index.m3u8
-#EXTINF:0 tvg-rec="3",M+ Comedia ES
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/7066/index.m3u8
-#EXTINF:0 tvg-rec="3",M+ Drama ES
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/7067/index.m3u8
-#EXTINF:0 tvg-rec="0",Премиальное HD
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/7222/index.m3u8
-#EXTINF:0 tvg-rec="0",RTL Passion HD DE
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/7230/index.m3u8
-#EXTINF:0 tvg-rec="0",Romance TV DE
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/7231/index.m3u8
-#EXTINF:0 tvg-rec="0",Киносемья HD
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/7244/index.m3u8
-#EXTINF:0 tvg-rec="0",Киносвидание HD
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/7245/index.m3u8
-#EXTINF:0 tvg-rec="0",Страшное HD
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/7247/index.m3u8
-#EXTINF:0 tvg-rec="0",Кинокомедия HD
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/7248/index.m3u8
-#EXTINF:0 tvg-rec="0",Киномикс HD
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/7249/index.m3u8
 #EXTINF:0 tvg-rec="0",Кинохит HD
 #EXTGRP:кино 1
 http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/7250/index.m3u8
@@ -3865,21 +3380,12 @@ http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/7260/index.m3u8
 #EXTINF:0 tvg-rec="0",KinoJam 2 HD
 #EXTGRP:кино 1
 http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/7261/index.m3u8
-#EXTINF:0 tvg-rec="0",TVP Seriale HD PL
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/7281/index.m3u8
 #EXTINF:0 tvg-rec="0",Мосфильм. Золотая коллекция HD
 #EXTGRP:кино 1
 http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/7347/index.m3u8
 #EXTINF:0 tvg-rec="7",VF Adventure
 #EXTGRP:кино 1
 http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/10000/index.m3u8
-#EXTINF:0 tvg-rec="7",VF Anime
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/10001/index.m3u8
-#EXTINF:0 tvg-rec="7",VF Cartoon
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/10002/index.m3u8
 #EXTINF:0 tvg-rec="7",VF Comedy
 #EXTGRP:кино 1
 http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/10003/index.m3u8
@@ -3937,18 +3443,9 @@ http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/10084/index.m3u8
 #EXTINF:0 tvg-rec="7",VF Фильмы СССР
 #EXTGRP:кино 1
 http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/10085/index.m3u8
-#EXTINF:0 tvg-rec="7",VF Мультфильмы СССР
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/10086/index.m3u8
 #EXTINF:0 tvg-rec="7",VF Боевик
 #EXTGRP:кино 1
 http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/10087/index.m3u8
-#EXTINF:0 tvg-rec="7",FlixSnip HD
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/10060/index.m3u8
-#EXTINF:0 tvg-rec="3",Shot TV
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/526/index.m3u8
 #EXTINF:0 tvg-rec="7",CineMan
 #EXTGRP:кино 1
 http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/11004/index.m3u8
@@ -4015,15 +3512,6 @@ http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/11102/index.m3u8
 #EXTINF:0 tvg-rec="0",PG VHS HD
 #EXTGRP:кино 1
 http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/15000/index.m3u8
-#EXTINF:0 tvg-rec="0",VF TOP Series
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/11116/index.m3u8
-#EXTINF:0 tvg-rec="0",VF VHS Cartoon
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/11118/index.m3u8
-#EXTINF:0 tvg-rec="0",VF Art house
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/11119/index.m3u8
 #EXTINF:0 tvg-rec="0",VF Detective
 #EXTGRP:кино 1
 http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/11120/index.m3u8
@@ -4039,12 +3527,6 @@ http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/11123/index.m3u8
 #EXTINF:0 tvg-rec="0",TOP Великолепный Век HD
 #EXTGRP:кино 1
 http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/13001/index.m3u8
-#EXTINF:0 tvg-rec="0",TOP 80 S HD
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/13002/index.m3u8
-#EXTINF:0 tvg-rec="0",TOP BUDO HD
-#EXTGRP:кино 1
-http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/13003/index.m3u8
 #EXTINF:0 tvg-rec="0",TOP Cinema HD
 #EXTGRP:кино 1
 http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/13004/index.m3u8
@@ -4895,25 +4377,7 @@ http://bzm3mfjq.velstraso.top/iptv/X3RTSXQY3SXQNLX4R3BN53BD/31722/index.m3u8
 
 
 
-#EXTINF:0 tvg-rec="0",VF Вестерн
 
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/31553/index.m3u8
-
-
-
-#EXTINF:0 tvg-rec="0",BCU Russia 90s HD
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/31658/index.m3u8
-
-#EXTINF:0 tvg-rec="0",Liberty Кино UKR FHD
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/31660/index.m3u8
 
 #EXTINF:0 tvg-rec="0",VeleS СССР
 
@@ -5013,12 +4477,6 @@ http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/20021/index.m3u8
 
 http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/20022/index.m3u8
 
-#EXTINF:0 tvg-rec="0",4ever Drama HD UA
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/17051/index.m3u8
-
 #EXTINF:0 tvg-rec="0",NOW Series HD
 
 #EXTGRP:кино 2
@@ -5032,47 +4490,6 @@ http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/15102/index.m3u8
 
 http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/16089/index.m3u8
 
-#EXTINF:0 tvg-rec="3",VF Счастливы Вместе
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/9242/index.m3u8
-
-#EXTINF:0 tvg-rec="7",VF Бесстыжие
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/10075/index.m3u8
-
-#EXTINF:0 tvg-rec="7",VF Два с половиной человека
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/10062/index.m3u8
-
-#EXTINF:0 tvg-rec="0",VF С новым годом!
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/15524/index.m3u8
-
-#EXTINF:0 tvg-rec="0",VF Ёлки
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/14222/index.m3u8
-
-#EXTINF:0 tvg-rec="0",VF New Year
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/15522/index.m3u8
-
-#EXTINF:0 tvg-rec="0",VF Новогодний
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/17035/index.m3u8
 
 #EXTINF:0 tvg-rec="0",VF Гарри Поттер
 
@@ -5086,17 +4503,6 @@ http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/14230/index.m3u8
 
 http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/14221/index.m3u8
 
-#EXTINF:0 tvg-rec="0",VF Секс в большом городе
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/14224/index.m3u8
-
-#EXTINF:0 tvg-rec="0",VF Disney Movie
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/15010/index.m3u8
 
 #EXTINF:0 tvg-rec="0",VF Теория большого взрыва
 
@@ -5122,11 +4528,6 @@ http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/6516/index.m3u8
 
 http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/9232/index.m3u8
 
-#EXTINF:0 tvg-rec="0",BOX M.Serial HD
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/19280/index.m3u8
 
 #EXTINF:0 tvg-rec="0",BOX Serial HD
 
@@ -5151,24 +4552,6 @@ http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/101/index.m3u8
 #EXTGRP:кино 2
 
 http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/19216/index.m3u8
-
-#EXTINF:0 tvg-rec="3",FX Comedy HD PL
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/6107/index.m3u8
-
-#EXTINF:0 tvg-rec="3",Cinemax Hits HD US
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/6152/index.m3u8
-
-#EXTINF:0 tvg-rec="7",Ностальгия
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/102/index.m3u8
 
 
 #EXTINF:0 tvg-rec="7",Киномикс
@@ -5335,12 +4718,6 @@ http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/732/index.m3u8
 
 http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/733/index.m3u8
 
-#EXTINF:0 tvg-rec="0",Eye Cyber HD
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/20220/index.m3u8
-
 #EXTINF:0 tvg-rec="7",FAN
 
 #EXTGRP:кино 2
@@ -5487,11 +4864,6 @@ http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/2579/index.m3u8
 
 http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/6392/index.m3u8
 
-#EXTINF:0 tvg-rec="3",Trash HD
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/6396/index.m3u8
 
 #EXTINF:0 tvg-rec="0",Премиальное HD
 
@@ -6337,17 +5709,6 @@ http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/17004/index.m3u8
 
 http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/17005/index.m3u8
 
-#EXTINF:0 tvg-rec="0",VF Друзья
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/17006/index.m3u8
-
-#EXTINF:0 tvg-rec="0",VF СашаТаня
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/17008/index.m3u8
 
 #EXTINF:0 tvg-rec="0",VF Джеки Чан
 
@@ -6403,17 +5764,6 @@ http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/17016/index.m3u8
 
 http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/17017/index.m3u8
 
-#EXTINF:0 tvg-rec="0",VF Городок
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/18097/index.m3u8
-
-#EXTINF:0 tvg-rec="0",VF Comedy Woman
-
-#EXTGRP:кино 2
-
-http://cef23ac9.rossteleccom.net/iptv/UAUWK5VWZA3LSZW4ULE98FTW/18101/index.m3u8
 
 #EXTINF:0 tvg-rec="0",VF Игра престолов
 
@@ -7766,12 +7116,6 @@ http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10083/index.m3u8
 #EXTINF:0 tvg-rec="7",VF Мосфильм
 #EXTGRP:кино 3
 http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10084/index.m3u8
-#EXTINF:0 tvg-rec="7",VF Фильмы СССР
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10085/index.m3u8
-#EXTINF:0 tvg-rec="7",VF Мультфильмы СССР
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10086/index.m3u8
 #EXTINF:0 tvg-rec="7",VF Боевик
 #EXTGRP:кино 3
 http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/10087/index.m3u8
@@ -8330,45 +7674,12 @@ http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15096/index.m3u8
 #EXTINF:0 tvg-rec="0",Liberty Кино Микс 4K
 #EXTGRP:кино 3
 http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15110/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Симпсоны FHD
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15111/index.m3u8
 #EXTINF:0 tvg-rec="0",Liberty Сваты FHD
 #EXTGRP:кино 3
 http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/15164/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Южный Парк FHD
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16053/index.m3u8
 #EXTINF:0 tvg-rec="0",Liberty Комедии FHD
 #EXTGRP:кино 3
 http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16054/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Сериалы FHD
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/16055/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Кино ENG 4K
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17060/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Мульт ENG 4K
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/17061/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Мульт UKR 4K
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18044/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Кино UKR 4K
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18045/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty РусФильм 4K
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18046/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Мульт 4K
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18051/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Индия 4K
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18160/index.m3u8
-#EXTINF:0 tvg-rec="0",Liberty Куб 4K
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18161/index.m3u8
 #EXTINF:0 tvg-rec="0",Liberty Семейный 4K
 #EXTGRP:кино 3
 http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18178/index.m3u8
@@ -8552,12 +7863,6 @@ http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18136/index.m3u8
 #EXTINF:0 tvg-rec="0",Зал 12 (Триколор)
 #EXTGRP:кино 3
 http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/18137/index.m3u8
-#EXTINF:0 tvg-rec="0",Миллет HD (Крым)
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19258/index.m3u8
-#EXTINF:0 tvg-rec="0",BOX Franchise HD
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19274/index.m3u8
 #EXTINF:0 tvg-rec="0",BOX Hybrid HD
 #EXTGRP:кино 3
 http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19275/index.m3u8
@@ -8582,9 +7887,6 @@ http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19285/index.m3u8
 #EXTINF:0 tvg-rec="0",BOX Travel HD
 #EXTGRP:кино 3
 http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19418/index.m3u8
-#EXTINF:0 tvg-rec="0",BOX Western HD
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19419/index.m3u8
 #EXTINF:0 tvg-rec="0",BOX Zombie HD
 #EXTGRP:кино 3
 http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/19420/index.m3u8
@@ -8708,76 +8010,12 @@ http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31714/index.m3u8
 #EXTINF:0 tvg-rec="0",StrahTV Однажды в милиции
 #EXTGRP:кино 3
 http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31715/index.m3u8
-#EXTINF:0 tvg-rec="0",StrahTV Ольга HD
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31718/index.m3u8
-#EXTINF:0 tvg-rec="0",StrahTV Репка HD
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31719/index.m3u8
 #EXTINF:0 tvg-rec="0",StrahTV Страх 2.0 HD
 #EXTGRP:кино 3
 http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31720/index.m3u8
 #EXTINF:0 tvg-rec="0",StrahTV Фантастика 2.0 HD
 #EXTGRP:кино 3
 http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31722/index.m3u8
-#EXTINF:0 tvg-rec="0",Calle 13 HD ES
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31836/index.m3u8
-#EXTINF:0 tvg-rec="0",M+ Drama HD ES
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31866/index.m3u8
-#EXTINF:0 tvg-rec="0",M+ Acción HD ES
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31868/index.m3u8
-#EXTINF:0 tvg-rec="0",M+ Comedia HD ES
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31869/index.m3u8
-#EXTINF:0 tvg-rec="0",M+ Cine Español HD ES
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31870/index.m3u8
-#EXTINF:0 tvg-rec="0",M+ Estrenos HD ES
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31872/index.m3u8
-#EXTINF:0 tvg-rec="0",Warner TV HD ES
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31873/index.m3u8
-#EXTINF:0 tvg-rec="0",AXN HD ES
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31877/index.m3u8
-#EXTINF:0 tvg-rec="0",SYFY HD ES
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31880/index.m3u8
-#EXTINF:0 tvg-rec="0",Atreseries HD ES
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31882/index.m3u8
-#EXTINF:0 tvg-rec="0",TCM HD ES
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31883/index.m3u8
-#EXTINF:0 tvg-rec="0",КиноСезон HD
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31889/index.m3u8
-#EXTINF:0 tvg-rec="0",Suspenso HD ES
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31906/index.m3u8
-#EXTINF:0 tvg-rec="0",КиноКульт HD
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31914/index.m3u8
-#EXTINF:0 tvg-rec="0",Госфильмофонд. Машина времени HD
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31929/index.m3u8
-#EXTINF:0 tvg-rec="0",VHS-ка Сериал HD
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/31931/index.m3u8
-#EXTINF:0 tvg-rec="0",Saga TV
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/32103/index.m3u8
-#EXTINF:0 tvg-rec="0",Зал 20 (Триколор)
-#EXTGRP:кино 3
-http://iwxbj0qc.nexeraso.top/iptv/HTEAR4Q5ABHLVXKYSURSBPAQ/32107/index.m3u8
-
-
-
-
 
 
 #TEAMTV
